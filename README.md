@@ -407,7 +407,7 @@ Citations follow APA 7th edition.
 - Asia News Network. (2026, September 4). *Unchecked businesses blamed for raging wildfires in Indonesia*. https://asianews.network/?p=299021
 - iNews.id. (2026, July 19). *Karhutla di Indonesia capai 107.465 hektare, Kalbar paling luas terdampak* [Forest and land fires in Indonesia reach 107,465 hectares; West Kalimantan most affected]. RCTI+. https://www.rctiplus.com/news/detail/terkini/5431931/karhutla-di-indonesia-capai-107-465-hektare--kalbar-paling-luas-terdampak
 - Kompas.com. (2026, October 3). *Luas karhutla 2026 melonjak, perbaikan tata kelola lahan dan gambut jadi sorotan* [Burned area in 2026 surges; land and peat governance under scrutiny]. https://lestari.kompas.com/read/2026/10/03/093745086/luas-karhutla-2026-melonjak-perbaikan-tata-kelola-lahan-dan-gambut-jadi
-- Kompas TV. (2026, August 24). [Column on the 2026 forest and land fires, citing SiPongi] <!-- TODO: confirm the article title -->. https://www.kompas.tv/kolom/686991/karhutla-bukti-gagalnya-tata-kelola-hutan
+- Kompas TV. (2026, August 24). *Karhutla, bukti gagalnya tata kelola hutan* [Forest and land fires: Proof of failed forest governance]. https://www.kompas.tv/kolom/686991/karhutla-bukti-gagalnya-tata-kelola-hutan
 
 ### Independent monitoring reports
 
