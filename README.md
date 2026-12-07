@@ -13,15 +13,15 @@ power the dashboard in [`dashboard/`](dashboard/).
 > *Hotspot counts in this project are internal analysis results, not official figures. A hotspot is a satellite
 > detection of heat, not a measurement of burned area.*
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://indonesia-hotspot-analysis.streamlit.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/DcMurphys/indonesia-hotspot-analysis)](https://github.com/DcMurphys/indonesia-hotspot-analysis/releases)
+[![Version](https://img.shields.io/github/v/tag/DcMurphys/indonesia-hotspot-analysis?label=version)](https://github.com/DcMurphys/indonesia-hotspot-analysis/tags)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.68-FF4B4B)
 
-<!-- TODO: add the live demo link once the app is deployed to Streamlit Community Cloud. -->
-
-**Try the app:** run it on your own computer in a few commands (see [How to Run](#how-to-run)). Nothing needs to be
-downloaded or recomputed: the processed tables are already in `data/processed/`.
+**Try the app:** open the live dashboard at **[indonesia-hotspot-analysis.streamlit.app](https://indonesia-hotspot-analysis.streamlit.app)**, or run it on your own computer in a few
+commands (see [How to Run](#how-to-run)). Nothing needs to be downloaded or recomputed: the processed tables are
+already in `data/processed/`.
 
 ## At a glance
 
@@ -30,10 +30,10 @@ downloaded or recomputed: the processed tables are already in `data/processed/`.
 | Do the burned-area sources agree? | No. For January–June 2026, SiPongi (Ministry of Forestry) reports **107,465 ha** and Nusantara Atlas **about 103,000 ha**; for January–July, **202,004 ha** against **at least 285,914 ha**. SiPongi's reported year-on-year change moves from **+366%** to **+69%** when the period ends in July instead of June. |
 | How many hotspots, after cleaning? | **648,906** detections inside Indonesia; **629,234** after excluding static heat sources (volcanoes, industry). |
 | When did hotspots peak? | On **14 October 2026**; the busiest week started on **5 October 2026**. |
-| Where? | In September, Kalimantan Tengah ranked first; by November, Papua Selatan. Sulawesi Tenggara jumped from 17th to 4th, which needs a check for industrial heat sources. |
+| Where? | In September, Kalimantan Tengah ranked first; by November, Papua Selatan. Sulawesi Tenggara jumped from 17th to 4th, which needs a check for industrial heat sources. By island group, Kalimantan holds **50.8%** of fire detections, Papua **17.6%** and Sumatera **13.4%**. |
 | How much falls outside Indonesia? | **31,311 of 680,501** de-duplicated detections in the download box (**4.6%**): 18,862 at sea and 12,449 in other countries, led by Malaysia, Papua New Guinea and Timor-Leste. |
 | Do border provinces matter? | The seven provinces with a land border hold **35.3%** of fire detections. |
-| What changes the numbers most? | The confidence filter: on the clean data (static sources excluded), "high confidence only" keeps **18,938 of 629,234** hotspots (**3.0%**), while the weekly pattern stays the same (dashboard, *Method choices* page). In the raw download, high-confidence detections are 5.0% (33,937 of 680,502). |
+| What changes the numbers most? | The confidence filter: on the clean data (static sources excluded), "high confidence only" keeps **18,938 of 629,234** hotspots (**3.0%**), while the weekly pattern stays the same (Spearman ρ = 0.98 against all classes; notebook Section 6.2, dashboard *Method choices* page). In the raw download, high-confidence detections are 5.0% (33,937 of 680,502). |
 
 ### How the notebook is organised
 
@@ -235,7 +235,7 @@ Each step logs the rows before and after, and every removed row is kept with its
 | 2. Year-on-year | +366% (January–June) vs +69% (January–July), as reported |
 | 3. Peak | 14 October 2026; week starting 5 October 2026 |
 | 4. Ranking | November top 3: Papua Selatan, Kalimantan Tengah, Kalimantan Timur; Sulawesi Tenggara 17th → 4th, Sumatera Selatan 4th → 9th |
-| 5. Confidence | Nominal + high keeps 94.4% and high only 5.0% of raw detections; same weekly pattern |
+| 5. Confidence | On the clean data (static excluded), nominal + high keeps 94.6% and high only 3.0% of fire detections (raw download: 94.4% and 5.0%); same weekly pattern |
 | 6. Outside Indonesia | 31,311 of 680,501 (4.6%): sea 18,862, Malaysia 4,777, Papua New Guinea 3,815, Timor-Leste 3,736 |
 | 7. Border provinces | 35.3% of fire detections |
 
@@ -245,8 +245,8 @@ Each step logs the rows before and after, and every removed row is kept with its
 
 * **Data criteria D1–D6: met.** Coverage is complete, every row reconciles, every aggregate sums back, the static
   threshold is calibrated and the largest table the app reads is 10.969 MB.
-* **Business criteria:** B2 and B4 met in the notebook; B1 and the app side of B2 are checked by the dashboard tests;
-  B3 is partly met, because the confidence shares on the clean data are not yet stored in the notebook.
+* **Business criteria:** B2, B3 and B4 met in the notebook (the clean-data confidence shares are stored in Section 6.2);
+  B1 and the app side of B2 are checked by the dashboard tests.
 * **To revisit:** a few variables are redefined in later cells (the notebook now runs cleanly top to bottom, and the
   week-edge checks use the 27 full weeks); output labels and
   some exported category values are in Indonesian (the dashboard translates them).
@@ -276,7 +276,7 @@ Each step logs the rows before and after, and every removed row is kept with its
 | **Border provinces** | How do the seven land-border provinces compare with the rest, week by week? (7) |
 | **Method choices** | How much do the confidence filter, the region filter and the static-source flag change the numbers? (5–6) |
 
-The app has an English / Indonesian display switch. Default filters: static heat sources excluded, all confidence
+The app is live at [indonesia-hotspot-analysis.streamlit.app](https://indonesia-hotspot-analysis.streamlit.app) and has an English / Indonesian display switch. Default filters: static heat sources excluded, all confidence
 classes.
 
 ### 8.3 Refresh
@@ -303,8 +303,8 @@ holding 35.3% of them, while the burned-area sources disagree more as the period
 2. **Check persistent locations before attributing a provincial rise to land fires**, starting with Sulawesi Tenggara.
    *Who: fire-monitoring analysts.*
 3. **Use the separate border-province view** for weekly reviews. *Who: fire-monitoring analysts.*
-4. **Run the notebook top to bottom, fix the week-edge issues, and store the clean-data confidence and island-group
-   shares** before quoting them. *Who: the project author.*
+4. **Quote confidence and island-group shares from the stored outputs in Section 6.2** of the notebook, and re-run
+   that section after every refresh. *Who: the project author.*
 5. **Refresh when standard data replace near real-time data** for September–December. *Who: the project author.*
 6. **Reproduce the results** with the steps below and the reconciliation in Section 5.11 of the notebook. *Who:
    portfolio reviewers.*
