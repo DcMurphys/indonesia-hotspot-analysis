@@ -1,0 +1,23 @@
+# Rimberio theme ("Dwi Cahaya Dharma" brand). Verified with Streamlit 1.68.0.
+# primaryColor is Terracotta: Streamlit draws Cream/white text on it (4.3:1, bold UI text).
+# Keep in sync with dashboard/views/components/palette.py (checked by tests/test_theme.py).
+[theme]
+base = "light"
+primaryColor = "#B5562F"
+backgroundColor = "#F9F1E8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#422B1C"
+linkColor = "#4A6378"
+borderColor = "#C9BFAE"
+baseRadius = "0.5rem"
+# Open Sans (body) and Playfair Display (headings, proxy for The Seasons), Google Fonts, SIL OFL.
+font = "Open Sans:https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap"
+headingFont = "Playfair Display:https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap"
+chartCategoricalColors = ["#909D7B", "#B5562F", "#4A6378", "#645D1E"]
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"    # users see plain messages; tracebacks go to the log

@@ -1,0 +1,6 @@
+# App runtime, pinned. Streamlit Community Cloud reads this file because it sits next to the
+# entry point (dashboard/app.py). Keep it pure pins: no `-e .`, no local paths.
+streamlit==1.68.0
+altair==6.3.0         # charts; imported directly (also a streamlit dependency)
+pandas==3.1.2
+pyarrow==26.0.1       # st.dataframe and optional parquet reads

@@ -1,0 +1,30 @@
+# Python bytecode and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Data not needed by the app (GitHub rejects files over 100 MB)
+data/raw/
+data/processed/firms_viirs_noaa20_2026_clean.csv
+
+# OS files
+.DS_Store
+
+# Private working notes (not part of the published project)
+docs/

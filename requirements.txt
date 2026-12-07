@@ -1,0 +1,4 @@
+# Local pip install: the app runtime pins plus the shared package karhutla.
+# The pins live in dashboard/requirements.txt (also used by Streamlit Community Cloud).
+-r dashboard/requirements.txt
+-e .                  # shared package karhutla

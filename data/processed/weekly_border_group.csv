@@ -1,0 +1,1297 @@
+week_start,group,conf_class,is_static_source,n_hotspot,frp_sum,is_border,n_provinces
+2026-06-01,Kalimantan Barat,low,False,5,119.770,True,1
+2026-06-01,Kalimantan Barat,low,True,0,0.000,True,1
+2026-06-01,Kalimantan Barat,nominal,False,202,1582.610,True,1
+2026-06-01,Kalimantan Barat,nominal,True,1,3.560,True,1
+2026-06-01,Kalimantan Barat,high,False,2,46.210,True,1
+2026-06-01,Kalimantan Barat,high,True,0,0.000,True,1
+2026-06-01,Kalimantan Timur,low,False,1,20.720,True,1
+2026-06-01,Kalimantan Timur,low,True,0,0.000,True,1
+2026-06-01,Kalimantan Timur,nominal,False,105,630.250,True,1
+2026-06-01,Kalimantan Timur,nominal,True,51,146.470,True,1
+2026-06-01,Kalimantan Timur,high,False,0,0.000,True,1
+2026-06-01,Kalimantan Timur,high,True,0,0.000,True,1
+2026-06-01,Kalimantan Utara,low,False,0,0.000,True,1
+2026-06-01,Kalimantan Utara,low,True,0,0.000,True,1
+2026-06-01,Kalimantan Utara,nominal,False,13,42.690,True,1
+2026-06-01,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-06-01,Kalimantan Utara,high,False,0,0.000,True,1
+2026-06-01,Kalimantan Utara,high,True,0,0.000,True,1
+2026-06-01,Nusa Tenggara Timur,low,False,26,99.240,True,1
+2026-06-01,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-06-01,Nusa Tenggara Timur,nominal,False,143,681.380,True,1
+2026-06-01,Nusa Tenggara Timur,nominal,True,5,11.370,True,1
+2026-06-01,Nusa Tenggara Timur,high,False,1,4.340,True,1
+2026-06-01,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-06-01,Papua,low,False,0,0.000,True,1
+2026-06-01,Papua,low,True,0,0.000,True,1
+2026-06-01,Papua,nominal,False,2,5.470,True,1
+2026-06-01,Papua,nominal,True,8,32.640,True,1
+2026-06-01,Papua,high,False,0,0.000,True,1
+2026-06-01,Papua,high,True,0,0.000,True,1
+2026-06-01,Papua Pegunungan,low,False,0,0.000,True,1
+2026-06-01,Papua Pegunungan,low,True,0,0.000,True,1
+2026-06-01,Papua Pegunungan,nominal,False,5,15.960,True,1
+2026-06-01,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-06-01,Papua Pegunungan,high,False,0,0.000,True,1
+2026-06-01,Papua Pegunungan,high,True,0,0.000,True,1
+2026-06-01,Papua Selatan,low,False,3,17.580,True,1
+2026-06-01,Papua Selatan,low,True,0,0.000,True,1
+2026-06-01,Papua Selatan,nominal,False,112,684.330,True,1
+2026-06-01,Papua Selatan,nominal,True,0,0.000,True,1
+2026-06-01,Papua Selatan,high,False,4,76.010,True,1
+2026-06-01,Papua Selatan,high,True,0,0.000,True,1
+2026-06-01,Non-perbatasan,low,False,25,344.210,False,31
+2026-06-01,Non-perbatasan,low,True,9,44.570,False,31
+2026-06-01,Non-perbatasan,nominal,False,910,5287.890,False,31
+2026-06-01,Non-perbatasan,nominal,True,347,1060.330,False,31
+2026-06-01,Non-perbatasan,high,False,8,99.420,False,31
+2026-06-01,Non-perbatasan,high,True,0,0.000,False,31
+2026-06-08,Kalimantan Barat,low,False,0,0.000,True,1
+2026-06-08,Kalimantan Barat,low,True,0,0.000,True,1
+2026-06-08,Kalimantan Barat,nominal,False,15,74.530,True,1
+2026-06-08,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-06-08,Kalimantan Barat,high,False,0,0.000,True,1
+2026-06-08,Kalimantan Barat,high,True,0,0.000,True,1
+2026-06-08,Kalimantan Timur,low,False,2,32.200,True,1
+2026-06-08,Kalimantan Timur,low,True,0,0.000,True,1
+2026-06-08,Kalimantan Timur,nominal,False,61,374.690,True,1
+2026-06-08,Kalimantan Timur,nominal,True,45,121.650,True,1
+2026-06-08,Kalimantan Timur,high,False,1,11.720,True,1
+2026-06-08,Kalimantan Timur,high,True,0,0.000,True,1
+2026-06-08,Kalimantan Utara,low,False,0,0.000,True,1
+2026-06-08,Kalimantan Utara,low,True,0,0.000,True,1
+2026-06-08,Kalimantan Utara,nominal,False,25,118.270,True,1
+2026-06-08,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-06-08,Kalimantan Utara,high,False,0,0.000,True,1
+2026-06-08,Kalimantan Utara,high,True,0,0.000,True,1
+2026-06-08,Nusa Tenggara Timur,low,False,6,21.420,True,1
+2026-06-08,Nusa Tenggara Timur,low,True,1,12.820,True,1
+2026-06-08,Nusa Tenggara Timur,nominal,False,118,616.660,True,1
+2026-06-08,Nusa Tenggara Timur,nominal,True,17,66.840,True,1
+2026-06-08,Nusa Tenggara Timur,high,False,8,106.400,True,1
+2026-06-08,Nusa Tenggara Timur,high,True,1,15.940,True,1
+2026-06-08,Papua,low,False,0,0.000,True,1
+2026-06-08,Papua,low,True,0,0.000,True,1
+2026-06-08,Papua,nominal,False,11,74.770,True,1
+2026-06-08,Papua,nominal,True,12,64.020,True,1
+2026-06-08,Papua,high,False,1,28.420,True,1
+2026-06-08,Papua,high,True,0,0.000,True,1
+2026-06-08,Papua Pegunungan,low,False,0,0.000,True,1
+2026-06-08,Papua Pegunungan,low,True,0,0.000,True,1
+2026-06-08,Papua Pegunungan,nominal,False,52,457.230,True,1
+2026-06-08,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-06-08,Papua Pegunungan,high,False,0,0.000,True,1
+2026-06-08,Papua Pegunungan,high,True,0,0.000,True,1
+2026-06-08,Papua Selatan,low,False,9,28.050,True,1
+2026-06-08,Papua Selatan,low,True,0,0.000,True,1
+2026-06-08,Papua Selatan,nominal,False,205,1093.690,True,1
+2026-06-08,Papua Selatan,nominal,True,0,0.000,True,1
+2026-06-08,Papua Selatan,high,False,1,10.840,True,1
+2026-06-08,Papua Selatan,high,True,0,0.000,True,1
+2026-06-08,Non-perbatasan,low,False,23,82.080,False,31
+2026-06-08,Non-perbatasan,low,True,4,25.500,False,31
+2026-06-08,Non-perbatasan,nominal,False,463,1771.750,False,31
+2026-06-08,Non-perbatasan,nominal,True,354,1068.690,False,31
+2026-06-08,Non-perbatasan,high,False,3,40.050,False,31
+2026-06-08,Non-perbatasan,high,True,1,5.600,False,31
+2026-06-15,Kalimantan Barat,low,False,0,0.000,True,1
+2026-06-15,Kalimantan Barat,low,True,0,0.000,True,1
+2026-06-15,Kalimantan Barat,nominal,False,32,159.220,True,1
+2026-06-15,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-06-15,Kalimantan Barat,high,False,0,0.000,True,1
+2026-06-15,Kalimantan Barat,high,True,0,0.000,True,1
+2026-06-15,Kalimantan Timur,low,False,0,0.000,True,1
+2026-06-15,Kalimantan Timur,low,True,0,0.000,True,1
+2026-06-15,Kalimantan Timur,nominal,False,85,534.740,True,1
+2026-06-15,Kalimantan Timur,nominal,True,50,115.970,True,1
+2026-06-15,Kalimantan Timur,high,False,0,0.000,True,1
+2026-06-15,Kalimantan Timur,high,True,0,0.000,True,1
+2026-06-15,Kalimantan Utara,low,False,0,0.000,True,1
+2026-06-15,Kalimantan Utara,low,True,0,0.000,True,1
+2026-06-15,Kalimantan Utara,nominal,False,23,141.310,True,1
+2026-06-15,Kalimantan Utara,nominal,True,1,5.470,True,1
+2026-06-15,Kalimantan Utara,high,False,0,0.000,True,1
+2026-06-15,Kalimantan Utara,high,True,0,0.000,True,1
+2026-06-15,Nusa Tenggara Timur,low,False,5,12.580,True,1
+2026-06-15,Nusa Tenggara Timur,low,True,2,7.790,True,1
+2026-06-15,Nusa Tenggara Timur,nominal,False,81,371.120,True,1
+2026-06-15,Nusa Tenggara Timur,nominal,True,26,91.180,True,1
+2026-06-15,Nusa Tenggara Timur,high,False,0,0.000,True,1
+2026-06-15,Nusa Tenggara Timur,high,True,1,11.300,True,1
+2026-06-15,Papua,low,False,0,0.000,True,1
+2026-06-15,Papua,low,True,0,0.000,True,1
+2026-06-15,Papua,nominal,False,9,24.490,True,1
+2026-06-15,Papua,nominal,True,13,44.470,True,1
+2026-06-15,Papua,high,False,0,0.000,True,1
+2026-06-15,Papua,high,True,0,0.000,True,1
+2026-06-15,Papua Pegunungan,low,False,2,51.780,True,1
+2026-06-15,Papua Pegunungan,low,True,0,0.000,True,1
+2026-06-15,Papua Pegunungan,nominal,False,76,597.700,True,1
+2026-06-15,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-06-15,Papua Pegunungan,high,False,2,17.350,True,1
+2026-06-15,Papua Pegunungan,high,True,0,0.000,True,1
+2026-06-15,Papua Selatan,low,False,23,212.620,True,1
+2026-06-15,Papua Selatan,low,True,0,0.000,True,1
+2026-06-15,Papua Selatan,nominal,False,555,3524.490,True,1
+2026-06-15,Papua Selatan,nominal,True,0,0.000,True,1
+2026-06-15,Papua Selatan,high,False,10,210.420,True,1
+2026-06-15,Papua Selatan,high,True,0,0.000,True,1
+2026-06-15,Non-perbatasan,low,False,24,76.940,False,31
+2026-06-15,Non-perbatasan,low,True,9,46.200,False,31
+2026-06-15,Non-perbatasan,nominal,False,624,2454.730,False,31
+2026-06-15,Non-perbatasan,nominal,True,461,1623.420,False,31
+2026-06-15,Non-perbatasan,high,False,9,119.300,False,31
+2026-06-15,Non-perbatasan,high,True,5,121.500,False,31
+2026-06-22,Kalimantan Barat,low,False,0,0.000,True,1
+2026-06-22,Kalimantan Barat,low,True,0,0.000,True,1
+2026-06-22,Kalimantan Barat,nominal,False,117,638.660,True,1
+2026-06-22,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-06-22,Kalimantan Barat,high,False,0,0.000,True,1
+2026-06-22,Kalimantan Barat,high,True,0,0.000,True,1
+2026-06-22,Kalimantan Timur,low,False,1,20.980,True,1
+2026-06-22,Kalimantan Timur,low,True,0,0.000,True,1
+2026-06-22,Kalimantan Timur,nominal,False,171,1063.210,True,1
+2026-06-22,Kalimantan Timur,nominal,True,82,259.410,True,1
+2026-06-22,Kalimantan Timur,high,False,3,30.590,True,1
+2026-06-22,Kalimantan Timur,high,True,0,0.000,True,1
+2026-06-22,Kalimantan Utara,low,False,0,0.000,True,1
+2026-06-22,Kalimantan Utara,low,True,0,0.000,True,1
+2026-06-22,Kalimantan Utara,nominal,False,10,75.290,True,1
+2026-06-22,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-06-22,Kalimantan Utara,high,False,1,17.710,True,1
+2026-06-22,Kalimantan Utara,high,True,0,0.000,True,1
+2026-06-22,Nusa Tenggara Timur,low,False,7,24.370,True,1
+2026-06-22,Nusa Tenggara Timur,low,True,1,41.080,True,1
+2026-06-22,Nusa Tenggara Timur,nominal,False,123,531.880,True,1
+2026-06-22,Nusa Tenggara Timur,nominal,True,23,200.510,True,1
+2026-06-22,Nusa Tenggara Timur,high,False,2,22.790,True,1
+2026-06-22,Nusa Tenggara Timur,high,True,1,12.510,True,1
+2026-06-22,Papua,low,False,0,0.000,True,1
+2026-06-22,Papua,low,True,0,0.000,True,1
+2026-06-22,Papua,nominal,False,4,19.430,True,1
+2026-06-22,Papua,nominal,True,13,66.520,True,1
+2026-06-22,Papua,high,False,0,0.000,True,1
+2026-06-22,Papua,high,True,0,0.000,True,1
+2026-06-22,Papua Pegunungan,low,False,0,0.000,True,1
+2026-06-22,Papua Pegunungan,low,True,0,0.000,True,1
+2026-06-22,Papua Pegunungan,nominal,False,23,218.760,True,1
+2026-06-22,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-06-22,Papua Pegunungan,high,False,0,0.000,True,1
+2026-06-22,Papua Pegunungan,high,True,0,0.000,True,1
+2026-06-22,Papua Selatan,low,False,1,39.280,True,1
+2026-06-22,Papua Selatan,low,True,0,0.000,True,1
+2026-06-22,Papua Selatan,nominal,False,141,647.430,True,1
+2026-06-22,Papua Selatan,nominal,True,0,0.000,True,1
+2026-06-22,Papua Selatan,high,False,7,173.900,True,1
+2026-06-22,Papua Selatan,high,True,0,0.000,True,1
+2026-06-22,Non-perbatasan,low,False,21,305.330,False,31
+2026-06-22,Non-perbatasan,low,True,15,233.540,False,31
+2026-06-22,Non-perbatasan,nominal,False,889,4473.470,False,31
+2026-06-22,Non-perbatasan,nominal,True,518,2166.620,False,31
+2026-06-22,Non-perbatasan,high,False,10,109.290,False,31
+2026-06-22,Non-perbatasan,high,True,6,104.970,False,31
+2026-06-29,Kalimantan Barat,low,False,1,21.470,True,1
+2026-06-29,Kalimantan Barat,low,True,0,0.000,True,1
+2026-06-29,Kalimantan Barat,nominal,False,116,823.740,True,1
+2026-06-29,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-06-29,Kalimantan Barat,high,False,1,10.670,True,1
+2026-06-29,Kalimantan Barat,high,True,0,0.000,True,1
+2026-06-29,Kalimantan Timur,low,False,2,34.040,True,1
+2026-06-29,Kalimantan Timur,low,True,1,7.550,True,1
+2026-06-29,Kalimantan Timur,nominal,False,106,569.170,True,1
+2026-06-29,Kalimantan Timur,nominal,True,63,187.130,True,1
+2026-06-29,Kalimantan Timur,high,False,2,26.130,True,1
+2026-06-29,Kalimantan Timur,high,True,0,0.000,True,1
+2026-06-29,Kalimantan Utara,low,False,0,0.000,True,1
+2026-06-29,Kalimantan Utara,low,True,0,0.000,True,1
+2026-06-29,Kalimantan Utara,nominal,False,11,50.090,True,1
+2026-06-29,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-06-29,Kalimantan Utara,high,False,0,0.000,True,1
+2026-06-29,Kalimantan Utara,high,True,0,0.000,True,1
+2026-06-29,Nusa Tenggara Timur,low,False,11,48.600,True,1
+2026-06-29,Nusa Tenggara Timur,low,True,2,21.100,True,1
+2026-06-29,Nusa Tenggara Timur,nominal,False,196,1290.290,True,1
+2026-06-29,Nusa Tenggara Timur,nominal,True,25,117.660,True,1
+2026-06-29,Nusa Tenggara Timur,high,False,5,111.650,True,1
+2026-06-29,Nusa Tenggara Timur,high,True,2,20.210,True,1
+2026-06-29,Papua,low,False,0,0.000,True,1
+2026-06-29,Papua,low,True,0,0.000,True,1
+2026-06-29,Papua,nominal,False,8,28.010,True,1
+2026-06-29,Papua,nominal,True,5,18.610,True,1
+2026-06-29,Papua,high,False,0,0.000,True,1
+2026-06-29,Papua,high,True,1,4.210,True,1
+2026-06-29,Papua Pegunungan,low,False,0,0.000,True,1
+2026-06-29,Papua Pegunungan,low,True,0,0.000,True,1
+2026-06-29,Papua Pegunungan,nominal,False,7,20.710,True,1
+2026-06-29,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-06-29,Papua Pegunungan,high,False,0,0.000,True,1
+2026-06-29,Papua Pegunungan,high,True,0,0.000,True,1
+2026-06-29,Papua Selatan,low,False,10,40.410,True,1
+2026-06-29,Papua Selatan,low,True,0,0.000,True,1
+2026-06-29,Papua Selatan,nominal,False,445,2917.420,True,1
+2026-06-29,Papua Selatan,nominal,True,0,0.000,True,1
+2026-06-29,Papua Selatan,high,False,11,186.920,True,1
+2026-06-29,Papua Selatan,high,True,0,0.000,True,1
+2026-06-29,Non-perbatasan,low,False,78,298.580,False,31
+2026-06-29,Non-perbatasan,low,True,19,117.170,False,31
+2026-06-29,Non-perbatasan,nominal,False,1245,6094.070,False,31
+2026-06-29,Non-perbatasan,nominal,True,480,1834.870,False,31
+2026-06-29,Non-perbatasan,high,False,9,124.810,False,31
+2026-06-29,Non-perbatasan,high,True,6,82.140,False,31
+2026-07-06,Kalimantan Barat,low,False,6,106.630,True,1
+2026-07-06,Kalimantan Barat,low,True,0,0.000,True,1
+2026-07-06,Kalimantan Barat,nominal,False,508,4669.470,True,1
+2026-07-06,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-07-06,Kalimantan Barat,high,False,7,89.680,True,1
+2026-07-06,Kalimantan Barat,high,True,0,0.000,True,1
+2026-07-06,Kalimantan Timur,low,False,2,10.490,True,1
+2026-07-06,Kalimantan Timur,low,True,0,0.000,True,1
+2026-07-06,Kalimantan Timur,nominal,False,302,1806.620,True,1
+2026-07-06,Kalimantan Timur,nominal,True,79,300.120,True,1
+2026-07-06,Kalimantan Timur,high,False,3,37.820,True,1
+2026-07-06,Kalimantan Timur,high,True,0,0.000,True,1
+2026-07-06,Kalimantan Utara,low,False,0,0.000,True,1
+2026-07-06,Kalimantan Utara,low,True,0,0.000,True,1
+2026-07-06,Kalimantan Utara,nominal,False,12,84.100,True,1
+2026-07-06,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-07-06,Kalimantan Utara,high,False,0,0.000,True,1
+2026-07-06,Kalimantan Utara,high,True,0,0.000,True,1
+2026-07-06,Nusa Tenggara Timur,low,False,24,108.470,True,1
+2026-07-06,Nusa Tenggara Timur,low,True,2,15.220,True,1
+2026-07-06,Nusa Tenggara Timur,nominal,False,385,1935.900,True,1
+2026-07-06,Nusa Tenggara Timur,nominal,True,26,123.160,True,1
+2026-07-06,Nusa Tenggara Timur,high,False,10,120.910,True,1
+2026-07-06,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-07-06,Papua,low,False,0,0.000,True,1
+2026-07-06,Papua,low,True,0,0.000,True,1
+2026-07-06,Papua,nominal,False,16,108.870,True,1
+2026-07-06,Papua,nominal,True,15,59.260,True,1
+2026-07-06,Papua,high,False,1,21.520,True,1
+2026-07-06,Papua,high,True,0,0.000,True,1
+2026-07-06,Papua Pegunungan,low,False,0,0.000,True,1
+2026-07-06,Papua Pegunungan,low,True,0,0.000,True,1
+2026-07-06,Papua Pegunungan,nominal,False,46,297.730,True,1
+2026-07-06,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-07-06,Papua Pegunungan,high,False,4,55.700,True,1
+2026-07-06,Papua Pegunungan,high,True,0,0.000,True,1
+2026-07-06,Papua Selatan,low,False,3,80.560,True,1
+2026-07-06,Papua Selatan,low,True,0,0.000,True,1
+2026-07-06,Papua Selatan,nominal,False,95,692.220,True,1
+2026-07-06,Papua Selatan,nominal,True,0,0.000,True,1
+2026-07-06,Papua Selatan,high,False,0,0.000,True,1
+2026-07-06,Papua Selatan,high,True,0,0.000,True,1
+2026-07-06,Non-perbatasan,low,False,128,871.410,False,31
+2026-07-06,Non-perbatasan,low,True,11,55.960,False,31
+2026-07-06,Non-perbatasan,nominal,False,2379,12936.000,False,31
+2026-07-06,Non-perbatasan,nominal,True,540,1599.630,False,31
+2026-07-06,Non-perbatasan,high,False,69,1325.670,False,31
+2026-07-06,Non-perbatasan,high,True,1,7.040,False,31
+2026-07-13,Kalimantan Barat,low,False,23,1156.330,True,1
+2026-07-13,Kalimantan Barat,low,True,0,0.000,True,1
+2026-07-13,Kalimantan Barat,nominal,False,768,8326.920,True,1
+2026-07-13,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-07-13,Kalimantan Barat,high,False,77,1650.950,True,1
+2026-07-13,Kalimantan Barat,high,True,0,0.000,True,1
+2026-07-13,Kalimantan Timur,low,False,3,26.590,True,1
+2026-07-13,Kalimantan Timur,low,True,1,8.860,True,1
+2026-07-13,Kalimantan Timur,nominal,False,373,2376.770,True,1
+2026-07-13,Kalimantan Timur,nominal,True,70,243.570,True,1
+2026-07-13,Kalimantan Timur,high,False,9,101.620,True,1
+2026-07-13,Kalimantan Timur,high,True,1,7.490,True,1
+2026-07-13,Kalimantan Utara,low,False,2,54.250,True,1
+2026-07-13,Kalimantan Utara,low,True,0,0.000,True,1
+2026-07-13,Kalimantan Utara,nominal,False,19,224.030,True,1
+2026-07-13,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-07-13,Kalimantan Utara,high,False,0,0.000,True,1
+2026-07-13,Kalimantan Utara,high,True,0,0.000,True,1
+2026-07-13,Nusa Tenggara Timur,low,False,10,42.700,True,1
+2026-07-13,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-07-13,Nusa Tenggara Timur,nominal,False,277,1803.630,True,1
+2026-07-13,Nusa Tenggara Timur,nominal,True,16,70.610,True,1
+2026-07-13,Nusa Tenggara Timur,high,False,5,127.100,True,1
+2026-07-13,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-07-13,Papua,low,False,0,0.000,True,1
+2026-07-13,Papua,low,True,0,0.000,True,1
+2026-07-13,Papua,nominal,False,18,77.940,True,1
+2026-07-13,Papua,nominal,True,6,43.570,True,1
+2026-07-13,Papua,high,False,1,5.730,True,1
+2026-07-13,Papua,high,True,0,0.000,True,1
+2026-07-13,Papua Pegunungan,low,False,3,272.150,True,1
+2026-07-13,Papua Pegunungan,low,True,0,0.000,True,1
+2026-07-13,Papua Pegunungan,nominal,False,77,520.430,True,1
+2026-07-13,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-07-13,Papua Pegunungan,high,False,0,0.000,True,1
+2026-07-13,Papua Pegunungan,high,True,0,0.000,True,1
+2026-07-13,Papua Selatan,low,False,19,246.580,True,1
+2026-07-13,Papua Selatan,low,True,0,0.000,True,1
+2026-07-13,Papua Selatan,nominal,False,700,3725.020,True,1
+2026-07-13,Papua Selatan,nominal,True,0,0.000,True,1
+2026-07-13,Papua Selatan,high,False,17,222.540,True,1
+2026-07-13,Papua Selatan,high,True,0,0.000,True,1
+2026-07-13,Non-perbatasan,low,False,104,1059.950,False,31
+2026-07-13,Non-perbatasan,low,True,20,119.500,False,31
+2026-07-13,Non-perbatasan,nominal,False,2665,14914.540,False,31
+2026-07-13,Non-perbatasan,nominal,True,574,1737.380,False,31
+2026-07-13,Non-perbatasan,high,False,49,669.510,False,31
+2026-07-13,Non-perbatasan,high,True,3,36.890,False,31
+2026-07-20,Kalimantan Barat,low,False,48,1099.090,True,1
+2026-07-20,Kalimantan Barat,low,True,0,0.000,True,1
+2026-07-20,Kalimantan Barat,nominal,False,1990,19242.130,True,1
+2026-07-20,Kalimantan Barat,nominal,True,3,7.860,True,1
+2026-07-20,Kalimantan Barat,high,False,54,792.870,True,1
+2026-07-20,Kalimantan Barat,high,True,0,0.000,True,1
+2026-07-20,Kalimantan Timur,low,False,1,12.060,True,1
+2026-07-20,Kalimantan Timur,low,True,0,0.000,True,1
+2026-07-20,Kalimantan Timur,nominal,False,100,444.450,True,1
+2026-07-20,Kalimantan Timur,nominal,True,50,152.910,True,1
+2026-07-20,Kalimantan Timur,high,False,6,79.210,True,1
+2026-07-20,Kalimantan Timur,high,True,1,11.750,True,1
+2026-07-20,Kalimantan Utara,low,False,1,21.270,True,1
+2026-07-20,Kalimantan Utara,low,True,0,0.000,True,1
+2026-07-20,Kalimantan Utara,nominal,False,9,47.200,True,1
+2026-07-20,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-07-20,Kalimantan Utara,high,False,0,0.000,True,1
+2026-07-20,Kalimantan Utara,high,True,0,0.000,True,1
+2026-07-20,Nusa Tenggara Timur,low,False,12,48.150,True,1
+2026-07-20,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-07-20,Nusa Tenggara Timur,nominal,False,250,1234.780,True,1
+2026-07-20,Nusa Tenggara Timur,nominal,True,10,38.780,True,1
+2026-07-20,Nusa Tenggara Timur,high,False,9,119.180,True,1
+2026-07-20,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-07-20,Papua,low,False,0,0.000,True,1
+2026-07-20,Papua,low,True,0,0.000,True,1
+2026-07-20,Papua,nominal,False,30,142.840,True,1
+2026-07-20,Papua,nominal,True,14,85.730,True,1
+2026-07-20,Papua,high,False,0,0.000,True,1
+2026-07-20,Papua,high,True,1,9.670,True,1
+2026-07-20,Papua Pegunungan,low,False,4,24.230,True,1
+2026-07-20,Papua Pegunungan,low,True,0,0.000,True,1
+2026-07-20,Papua Pegunungan,nominal,False,72,545.530,True,1
+2026-07-20,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-07-20,Papua Pegunungan,high,False,3,39.130,True,1
+2026-07-20,Papua Pegunungan,high,True,0,0.000,True,1
+2026-07-20,Papua Selatan,low,False,83,552.220,True,1
+2026-07-20,Papua Selatan,low,True,0,0.000,True,1
+2026-07-20,Papua Selatan,nominal,False,2106,13193.550,True,1
+2026-07-20,Papua Selatan,nominal,True,2,2.880,True,1
+2026-07-20,Papua Selatan,high,False,90,1232.340,True,1
+2026-07-20,Papua Selatan,high,True,0,0.000,True,1
+2026-07-20,Non-perbatasan,low,False,211,1163.980,False,31
+2026-07-20,Non-perbatasan,low,True,14,79.620,False,31
+2026-07-20,Non-perbatasan,nominal,False,3229,19202.900,False,31
+2026-07-20,Non-perbatasan,nominal,True,431,1284.610,False,31
+2026-07-20,Non-perbatasan,high,False,60,1194.050,False,31
+2026-07-20,Non-perbatasan,high,True,2,29.050,False,31
+2026-07-27,Kalimantan Barat,low,False,36,1477.490,True,1
+2026-07-27,Kalimantan Barat,low,True,0,0.000,True,1
+2026-07-27,Kalimantan Barat,nominal,False,1679,22043.980,True,1
+2026-07-27,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-07-27,Kalimantan Barat,high,False,19,586.970,True,1
+2026-07-27,Kalimantan Barat,high,True,0,0.000,True,1
+2026-07-27,Kalimantan Timur,low,False,7,91.970,True,1
+2026-07-27,Kalimantan Timur,low,True,0,0.000,True,1
+2026-07-27,Kalimantan Timur,nominal,False,368,2455.700,True,1
+2026-07-27,Kalimantan Timur,nominal,True,79,233.880,True,1
+2026-07-27,Kalimantan Timur,high,False,8,149.500,True,1
+2026-07-27,Kalimantan Timur,high,True,0,0.000,True,1
+2026-07-27,Kalimantan Utara,low,False,1,6.770,True,1
+2026-07-27,Kalimantan Utara,low,True,0,0.000,True,1
+2026-07-27,Kalimantan Utara,nominal,False,70,533.740,True,1
+2026-07-27,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-07-27,Kalimantan Utara,high,False,0,0.000,True,1
+2026-07-27,Kalimantan Utara,high,True,0,0.000,True,1
+2026-07-27,Nusa Tenggara Timur,low,False,28,129.930,True,1
+2026-07-27,Nusa Tenggara Timur,low,True,1,5.770,True,1
+2026-07-27,Nusa Tenggara Timur,nominal,False,382,2273.750,True,1
+2026-07-27,Nusa Tenggara Timur,nominal,True,27,130.980,True,1
+2026-07-27,Nusa Tenggara Timur,high,False,11,110.460,True,1
+2026-07-27,Nusa Tenggara Timur,high,True,3,37.350,True,1
+2026-07-27,Papua,low,False,3,11.720,True,1
+2026-07-27,Papua,low,True,0,0.000,True,1
+2026-07-27,Papua,nominal,False,9,28.910,True,1
+2026-07-27,Papua,nominal,True,6,36.790,True,1
+2026-07-27,Papua,high,False,0,0.000,True,1
+2026-07-27,Papua,high,True,0,0.000,True,1
+2026-07-27,Papua Pegunungan,low,False,5,121.070,True,1
+2026-07-27,Papua Pegunungan,low,True,0,0.000,True,1
+2026-07-27,Papua Pegunungan,nominal,False,174,1435.010,True,1
+2026-07-27,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-07-27,Papua Pegunungan,high,False,6,139.530,True,1
+2026-07-27,Papua Pegunungan,high,True,0,0.000,True,1
+2026-07-27,Papua Selatan,low,False,39,335.600,True,1
+2026-07-27,Papua Selatan,low,True,0,0.000,True,1
+2026-07-27,Papua Selatan,nominal,False,1851,10664.410,True,1
+2026-07-27,Papua Selatan,nominal,True,8,11.590,True,1
+2026-07-27,Papua Selatan,high,False,25,379.960,True,1
+2026-07-27,Papua Selatan,high,True,4,43.330,True,1
+2026-07-27,Non-perbatasan,low,False,134,1289.400,False,31
+2026-07-27,Non-perbatasan,low,True,16,83.550,False,31
+2026-07-27,Non-perbatasan,nominal,False,3109,17976.420,False,31
+2026-07-27,Non-perbatasan,nominal,True,526,1810.700,False,31
+2026-07-27,Non-perbatasan,high,False,84,1247.180,False,31
+2026-07-27,Non-perbatasan,high,True,4,58.310,False,31
+2026-08-03,Kalimantan Barat,low,False,360,7282.130,True,1
+2026-08-03,Kalimantan Barat,low,True,0,0.000,True,1
+2026-08-03,Kalimantan Barat,nominal,False,6610,68358.280,True,1
+2026-08-03,Kalimantan Barat,nominal,True,1,5.040,True,1
+2026-08-03,Kalimantan Barat,high,False,583,12718.290,True,1
+2026-08-03,Kalimantan Barat,high,True,0,0.000,True,1
+2026-08-03,Kalimantan Timur,low,False,46,740.090,True,1
+2026-08-03,Kalimantan Timur,low,True,1,8.120,True,1
+2026-08-03,Kalimantan Timur,nominal,False,1115,9812.800,True,1
+2026-08-03,Kalimantan Timur,nominal,True,139,481.490,True,1
+2026-08-03,Kalimantan Timur,high,False,47,804.900,True,1
+2026-08-03,Kalimantan Timur,high,True,0,0.000,True,1
+2026-08-03,Kalimantan Utara,low,False,9,223.760,True,1
+2026-08-03,Kalimantan Utara,low,True,0,0.000,True,1
+2026-08-03,Kalimantan Utara,nominal,False,302,4607.020,True,1
+2026-08-03,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-08-03,Kalimantan Utara,high,False,27,699.090,True,1
+2026-08-03,Kalimantan Utara,high,True,0,0.000,True,1
+2026-08-03,Nusa Tenggara Timur,low,False,58,254.450,True,1
+2026-08-03,Nusa Tenggara Timur,low,True,1,21.020,True,1
+2026-08-03,Nusa Tenggara Timur,nominal,False,426,2307.760,True,1
+2026-08-03,Nusa Tenggara Timur,nominal,True,25,136.480,True,1
+2026-08-03,Nusa Tenggara Timur,high,False,3,31.510,True,1
+2026-08-03,Nusa Tenggara Timur,high,True,3,46.690,True,1
+2026-08-03,Papua,low,False,0,0.000,True,1
+2026-08-03,Papua,low,True,0,0.000,True,1
+2026-08-03,Papua,nominal,False,16,79.180,True,1
+2026-08-03,Papua,nominal,True,15,86.470,True,1
+2026-08-03,Papua,high,False,0,0.000,True,1
+2026-08-03,Papua,high,True,0,0.000,True,1
+2026-08-03,Papua Pegunungan,low,False,4,18.870,True,1
+2026-08-03,Papua Pegunungan,low,True,0,0.000,True,1
+2026-08-03,Papua Pegunungan,nominal,False,161,1340.780,True,1
+2026-08-03,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-08-03,Papua Pegunungan,high,False,12,349.750,True,1
+2026-08-03,Papua Pegunungan,high,True,0,0.000,True,1
+2026-08-03,Papua Selatan,low,False,29,624.970,True,1
+2026-08-03,Papua Selatan,low,True,0,0.000,True,1
+2026-08-03,Papua Selatan,nominal,False,1083,7577.530,True,1
+2026-08-03,Papua Selatan,nominal,True,5,77.810,True,1
+2026-08-03,Papua Selatan,high,False,42,661.390,True,1
+2026-08-03,Papua Selatan,high,True,2,72.350,True,1
+2026-08-03,Non-perbatasan,low,False,465,3246.220,False,31
+2026-08-03,Non-perbatasan,low,True,50,306.960,False,31
+2026-08-03,Non-perbatasan,nominal,False,7031,46494.710,False,31
+2026-08-03,Non-perbatasan,nominal,True,849,3160.210,False,31
+2026-08-03,Non-perbatasan,high,False,265,5035.480,False,31
+2026-08-03,Non-perbatasan,high,True,6,86.220,False,31
+2026-08-10,Kalimantan Barat,low,False,329,5853.410,True,1
+2026-08-10,Kalimantan Barat,low,True,0,0.000,True,1
+2026-08-10,Kalimantan Barat,nominal,False,6135,63595.210,True,1
+2026-08-10,Kalimantan Barat,nominal,True,3,5.060,True,1
+2026-08-10,Kalimantan Barat,high,False,241,4785.050,True,1
+2026-08-10,Kalimantan Barat,high,True,0,0.000,True,1
+2026-08-10,Kalimantan Timur,low,False,17,541.680,True,1
+2026-08-10,Kalimantan Timur,low,True,0,0.000,True,1
+2026-08-10,Kalimantan Timur,nominal,False,1425,8493.850,True,1
+2026-08-10,Kalimantan Timur,nominal,True,134,347.710,True,1
+2026-08-10,Kalimantan Timur,high,False,39,591.910,True,1
+2026-08-10,Kalimantan Timur,high,True,2,14.260,True,1
+2026-08-10,Kalimantan Utara,low,False,18,551.710,True,1
+2026-08-10,Kalimantan Utara,low,True,0,0.000,True,1
+2026-08-10,Kalimantan Utara,nominal,False,342,3644.930,True,1
+2026-08-10,Kalimantan Utara,nominal,True,2,7.600,True,1
+2026-08-10,Kalimantan Utara,high,False,24,740.270,True,1
+2026-08-10,Kalimantan Utara,high,True,0,0.000,True,1
+2026-08-10,Nusa Tenggara Timur,low,False,50,270.200,True,1
+2026-08-10,Nusa Tenggara Timur,low,True,3,20.830,True,1
+2026-08-10,Nusa Tenggara Timur,nominal,False,386,2241.160,True,1
+2026-08-10,Nusa Tenggara Timur,nominal,True,29,219.590,True,1
+2026-08-10,Nusa Tenggara Timur,high,False,14,269.350,True,1
+2026-08-10,Nusa Tenggara Timur,high,True,1,9.060,True,1
+2026-08-10,Papua,low,False,2,8.720,True,1
+2026-08-10,Papua,low,True,0,0.000,True,1
+2026-08-10,Papua,nominal,False,36,225.680,True,1
+2026-08-10,Papua,nominal,True,10,52.600,True,1
+2026-08-10,Papua,high,False,0,0.000,True,1
+2026-08-10,Papua,high,True,0,0.000,True,1
+2026-08-10,Papua Pegunungan,low,False,9,53.270,True,1
+2026-08-10,Papua Pegunungan,low,True,0,0.000,True,1
+2026-08-10,Papua Pegunungan,nominal,False,82,540.660,True,1
+2026-08-10,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-08-10,Papua Pegunungan,high,False,0,0.000,True,1
+2026-08-10,Papua Pegunungan,high,True,0,0.000,True,1
+2026-08-10,Papua Selatan,low,False,173,1545.370,True,1
+2026-08-10,Papua Selatan,low,True,0,0.000,True,1
+2026-08-10,Papua Selatan,nominal,False,2864,20423.360,True,1
+2026-08-10,Papua Selatan,nominal,True,4,6.230,True,1
+2026-08-10,Papua Selatan,high,False,121,1931.440,True,1
+2026-08-10,Papua Selatan,high,True,1,9.550,True,1
+2026-08-10,Non-perbatasan,low,False,445,2424.470,False,31
+2026-08-10,Non-perbatasan,low,True,36,280.370,False,31
+2026-08-10,Non-perbatasan,nominal,False,7923,48135.870,False,31
+2026-08-10,Non-perbatasan,nominal,True,773,3502.680,False,31
+2026-08-10,Non-perbatasan,high,False,202,3236.920,False,31
+2026-08-10,Non-perbatasan,high,True,10,149.790,False,31
+2026-08-17,Kalimantan Barat,low,False,363,7693.830,True,1
+2026-08-17,Kalimantan Barat,low,True,0,0.000,True,1
+2026-08-17,Kalimantan Barat,nominal,False,7943,71950.200,True,1
+2026-08-17,Kalimantan Barat,nominal,True,3,6.360,True,1
+2026-08-17,Kalimantan Barat,high,False,396,8306.550,True,1
+2026-08-17,Kalimantan Barat,high,True,0,0.000,True,1
+2026-08-17,Kalimantan Timur,low,False,193,2634.700,True,1
+2026-08-17,Kalimantan Timur,low,True,5,50.710,True,1
+2026-08-17,Kalimantan Timur,nominal,False,2380,18294.120,True,1
+2026-08-17,Kalimantan Timur,nominal,True,153,552.080,True,1
+2026-08-17,Kalimantan Timur,high,False,46,953.330,True,1
+2026-08-17,Kalimantan Timur,high,True,1,8.320,True,1
+2026-08-17,Kalimantan Utara,low,False,18,280.510,True,1
+2026-08-17,Kalimantan Utara,low,True,0,0.000,True,1
+2026-08-17,Kalimantan Utara,nominal,False,390,4427.270,True,1
+2026-08-17,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-08-17,Kalimantan Utara,high,False,5,50.210,True,1
+2026-08-17,Kalimantan Utara,high,True,0,0.000,True,1
+2026-08-17,Nusa Tenggara Timur,low,False,186,1682.320,True,1
+2026-08-17,Nusa Tenggara Timur,low,True,4,73.780,True,1
+2026-08-17,Nusa Tenggara Timur,nominal,False,1165,7626.810,True,1
+2026-08-17,Nusa Tenggara Timur,nominal,True,65,1139.850,True,1
+2026-08-17,Nusa Tenggara Timur,high,False,22,757.660,True,1
+2026-08-17,Nusa Tenggara Timur,high,True,12,402.960,True,1
+2026-08-17,Papua,low,False,59,368.470,True,1
+2026-08-17,Papua,low,True,4,18.680,True,1
+2026-08-17,Papua,nominal,False,215,1289.060,True,1
+2026-08-17,Papua,nominal,True,25,145.950,True,1
+2026-08-17,Papua,high,False,1,15.910,True,1
+2026-08-17,Papua,high,True,0,0.000,True,1
+2026-08-17,Papua Pegunungan,low,False,26,504.870,True,1
+2026-08-17,Papua Pegunungan,low,True,0,0.000,True,1
+2026-08-17,Papua Pegunungan,nominal,False,354,4513.930,True,1
+2026-08-17,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-08-17,Papua Pegunungan,high,False,17,685.680,True,1
+2026-08-17,Papua Pegunungan,high,True,0,0.000,True,1
+2026-08-17,Papua Selatan,low,False,491,3586.650,True,1
+2026-08-17,Papua Selatan,low,True,0,0.000,True,1
+2026-08-17,Papua Selatan,nominal,False,5537,38040.610,True,1
+2026-08-17,Papua Selatan,nominal,True,13,50.210,True,1
+2026-08-17,Papua Selatan,high,False,133,2815.630,True,1
+2026-08-17,Papua Selatan,high,True,0,0.000,True,1
+2026-08-17,Non-perbatasan,low,False,1546,15181.070,False,31
+2026-08-17,Non-perbatasan,low,True,45,332.170,False,31
+2026-08-17,Non-perbatasan,nominal,False,18523,134868.520,False,31
+2026-08-17,Non-perbatasan,nominal,True,1023,4634.460,False,31
+2026-08-17,Non-perbatasan,high,False,695,16470.210,False,31
+2026-08-17,Non-perbatasan,high,True,21,306.730,False,31
+2026-08-24,Kalimantan Barat,low,False,527,10650.990,True,1
+2026-08-24,Kalimantan Barat,low,True,0,0.000,True,1
+2026-08-24,Kalimantan Barat,nominal,False,10847,89061.330,True,1
+2026-08-24,Kalimantan Barat,nominal,True,10,36.520,True,1
+2026-08-24,Kalimantan Barat,high,False,388,9779.600,True,1
+2026-08-24,Kalimantan Barat,high,True,0,0.000,True,1
+2026-08-24,Kalimantan Timur,low,False,190,1788.610,True,1
+2026-08-24,Kalimantan Timur,low,True,3,21.500,True,1
+2026-08-24,Kalimantan Timur,nominal,False,2103,15693.770,True,1
+2026-08-24,Kalimantan Timur,nominal,True,137,554.660,True,1
+2026-08-24,Kalimantan Timur,high,False,54,1287.050,True,1
+2026-08-24,Kalimantan Timur,high,True,3,40.390,True,1
+2026-08-24,Kalimantan Utara,low,False,26,613.920,True,1
+2026-08-24,Kalimantan Utara,low,True,0,0.000,True,1
+2026-08-24,Kalimantan Utara,nominal,False,213,2955.770,True,1
+2026-08-24,Kalimantan Utara,nominal,True,1,2.370,True,1
+2026-08-24,Kalimantan Utara,high,False,5,557.220,True,1
+2026-08-24,Kalimantan Utara,high,True,0,0.000,True,1
+2026-08-24,Nusa Tenggara Timur,low,False,141,900.560,True,1
+2026-08-24,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-08-24,Nusa Tenggara Timur,nominal,False,819,5139.190,True,1
+2026-08-24,Nusa Tenggara Timur,nominal,True,74,1158.870,True,1
+2026-08-24,Nusa Tenggara Timur,high,False,29,437.160,True,1
+2026-08-24,Nusa Tenggara Timur,high,True,7,139.180,True,1
+2026-08-24,Papua,low,False,0,0.000,True,1
+2026-08-24,Papua,low,True,0,0.000,True,1
+2026-08-24,Papua,nominal,False,52,336.390,True,1
+2026-08-24,Papua,nominal,True,9,58.810,True,1
+2026-08-24,Papua,high,False,1,19.050,True,1
+2026-08-24,Papua,high,True,1,4.490,True,1
+2026-08-24,Papua Pegunungan,low,False,24,492.450,True,1
+2026-08-24,Papua Pegunungan,low,True,0,0.000,True,1
+2026-08-24,Papua Pegunungan,nominal,False,386,6458.620,True,1
+2026-08-24,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-08-24,Papua Pegunungan,high,False,68,1807.490,True,1
+2026-08-24,Papua Pegunungan,high,True,0,0.000,True,1
+2026-08-24,Papua Selatan,low,False,35,663.640,True,1
+2026-08-24,Papua Selatan,low,True,0,0.000,True,1
+2026-08-24,Papua Selatan,nominal,False,1612,13017.260,True,1
+2026-08-24,Papua Selatan,nominal,True,1,1.190,True,1
+2026-08-24,Papua Selatan,high,False,51,1390.780,True,1
+2026-08-24,Papua Selatan,high,True,0,0.000,True,1
+2026-08-24,Non-perbatasan,low,False,1648,19041.230,False,31
+2026-08-24,Non-perbatasan,low,True,48,288.950,False,31
+2026-08-24,Non-perbatasan,nominal,False,27306,190924.600,False,31
+2026-08-24,Non-perbatasan,nominal,True,918,3741.140,False,31
+2026-08-24,Non-perbatasan,high,False,966,21850.500,False,31
+2026-08-24,Non-perbatasan,high,True,11,170.400,False,31
+2026-08-31,Kalimantan Barat,low,False,744,12387.640,True,1
+2026-08-31,Kalimantan Barat,low,True,0,0.000,True,1
+2026-08-31,Kalimantan Barat,nominal,False,13111,93594.270,True,1
+2026-08-31,Kalimantan Barat,nominal,True,2,5.040,True,1
+2026-08-31,Kalimantan Barat,high,False,393,11256.550,True,1
+2026-08-31,Kalimantan Barat,high,True,0,0.000,True,1
+2026-08-31,Kalimantan Timur,low,False,60,882.720,True,1
+2026-08-31,Kalimantan Timur,low,True,2,10.850,True,1
+2026-08-31,Kalimantan Timur,nominal,False,2127,13223.050,True,1
+2026-08-31,Kalimantan Timur,nominal,True,99,300.580,True,1
+2026-08-31,Kalimantan Timur,high,False,79,1580.790,True,1
+2026-08-31,Kalimantan Timur,high,True,0,0.000,True,1
+2026-08-31,Kalimantan Utara,low,False,15,790.510,True,1
+2026-08-31,Kalimantan Utara,low,True,0,0.000,True,1
+2026-08-31,Kalimantan Utara,nominal,False,352,4486.790,True,1
+2026-08-31,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-08-31,Kalimantan Utara,high,False,35,669.810,True,1
+2026-08-31,Kalimantan Utara,high,True,0,0.000,True,1
+2026-08-31,Nusa Tenggara Timur,low,False,100,762.460,True,1
+2026-08-31,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-08-31,Nusa Tenggara Timur,nominal,False,710,4311.820,True,1
+2026-08-31,Nusa Tenggara Timur,nominal,True,34,384.350,True,1
+2026-08-31,Nusa Tenggara Timur,high,False,42,744.910,True,1
+2026-08-31,Nusa Tenggara Timur,high,True,8,109.900,True,1
+2026-08-31,Papua,low,False,4,15.280,True,1
+2026-08-31,Papua,low,True,0,0.000,True,1
+2026-08-31,Papua,nominal,False,54,243.560,True,1
+2026-08-31,Papua,nominal,True,5,27.500,True,1
+2026-08-31,Papua,high,False,0,0.000,True,1
+2026-08-31,Papua,high,True,0,0.000,True,1
+2026-08-31,Papua Pegunungan,low,False,6,314.040,True,1
+2026-08-31,Papua Pegunungan,low,True,0,0.000,True,1
+2026-08-31,Papua Pegunungan,nominal,False,78,1204.120,True,1
+2026-08-31,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-08-31,Papua Pegunungan,high,False,8,161.680,True,1
+2026-08-31,Papua Pegunungan,high,True,0,0.000,True,1
+2026-08-31,Papua Selatan,low,False,75,858.330,True,1
+2026-08-31,Papua Selatan,low,True,0,0.000,True,1
+2026-08-31,Papua Selatan,nominal,False,3144,22598.370,True,1
+2026-08-31,Papua Selatan,nominal,True,0,0.000,True,1
+2026-08-31,Papua Selatan,high,False,90,1512.340,True,1
+2026-08-31,Papua Selatan,high,True,0,0.000,True,1
+2026-08-31,Non-perbatasan,low,False,1748,17927.950,False,31
+2026-08-31,Non-perbatasan,low,True,42,341.180,False,31
+2026-08-31,Non-perbatasan,nominal,False,29904,187105.790,False,31
+2026-08-31,Non-perbatasan,nominal,True,737,2819.340,False,31
+2026-08-31,Non-perbatasan,high,False,885,17745.970,False,31
+2026-08-31,Non-perbatasan,high,True,6,116.990,False,31
+2026-09-07,Kalimantan Barat,low,False,98,1311.620,True,1
+2026-09-07,Kalimantan Barat,low,True,0,0.000,True,1
+2026-09-07,Kalimantan Barat,nominal,False,4561,31270.160,True,1
+2026-09-07,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-09-07,Kalimantan Barat,high,False,89,2380.220,True,1
+2026-09-07,Kalimantan Barat,high,True,0,0.000,True,1
+2026-09-07,Kalimantan Timur,low,False,132,1484.600,True,1
+2026-09-07,Kalimantan Timur,low,True,2,18.140,True,1
+2026-09-07,Kalimantan Timur,nominal,False,2089,14236.060,True,1
+2026-09-07,Kalimantan Timur,nominal,True,79,249.510,True,1
+2026-09-07,Kalimantan Timur,high,False,46,902.830,True,1
+2026-09-07,Kalimantan Timur,high,True,0,0.000,True,1
+2026-09-07,Kalimantan Utara,low,False,3,28.290,True,1
+2026-09-07,Kalimantan Utara,low,True,0,0.000,True,1
+2026-09-07,Kalimantan Utara,nominal,False,202,1962.830,True,1
+2026-09-07,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-09-07,Kalimantan Utara,high,False,6,90.160,True,1
+2026-09-07,Kalimantan Utara,high,True,0,0.000,True,1
+2026-09-07,Nusa Tenggara Timur,low,False,51,267.610,True,1
+2026-09-07,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-09-07,Nusa Tenggara Timur,nominal,False,570,3817.520,True,1
+2026-09-07,Nusa Tenggara Timur,nominal,True,22,315.070,True,1
+2026-09-07,Nusa Tenggara Timur,high,False,57,1021.490,True,1
+2026-09-07,Nusa Tenggara Timur,high,True,1,31.280,True,1
+2026-09-07,Papua,low,False,7,40.090,True,1
+2026-09-07,Papua,low,True,0,0.000,True,1
+2026-09-07,Papua,nominal,False,61,412.520,True,1
+2026-09-07,Papua,nominal,True,10,77.570,True,1
+2026-09-07,Papua,high,False,1,13.000,True,1
+2026-09-07,Papua,high,True,0,0.000,True,1
+2026-09-07,Papua Pegunungan,low,False,32,607.480,True,1
+2026-09-07,Papua Pegunungan,low,True,0,0.000,True,1
+2026-09-07,Papua Pegunungan,nominal,False,301,3032.140,True,1
+2026-09-07,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-09-07,Papua Pegunungan,high,False,31,653.630,True,1
+2026-09-07,Papua Pegunungan,high,True,0,0.000,True,1
+2026-09-07,Papua Selatan,low,False,208,2243.870,True,1
+2026-09-07,Papua Selatan,low,True,0,0.000,True,1
+2026-09-07,Papua Selatan,nominal,False,6182,42280.100,True,1
+2026-09-07,Papua Selatan,nominal,True,0,0.000,True,1
+2026-09-07,Papua Selatan,high,False,279,5466.080,True,1
+2026-09-07,Papua Selatan,high,True,0,0.000,True,1
+2026-09-07,Non-perbatasan,low,False,1030,9778.190,False,31
+2026-09-07,Non-perbatasan,low,True,37,297.730,False,31
+2026-09-07,Non-perbatasan,nominal,False,23074,136890.440,False,31
+2026-09-07,Non-perbatasan,nominal,True,667,3097.320,False,31
+2026-09-07,Non-perbatasan,high,False,702,14119.550,False,31
+2026-09-07,Non-perbatasan,high,True,12,199.830,False,31
+2026-09-14,Kalimantan Barat,low,False,118,1978.870,True,1
+2026-09-14,Kalimantan Barat,low,True,0,0.000,True,1
+2026-09-14,Kalimantan Barat,nominal,False,5022,35171.250,True,1
+2026-09-14,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-09-14,Kalimantan Barat,high,False,188,4195.830,True,1
+2026-09-14,Kalimantan Barat,high,True,0,0.000,True,1
+2026-09-14,Kalimantan Timur,low,False,248,2484.480,True,1
+2026-09-14,Kalimantan Timur,low,True,5,40.460,True,1
+2026-09-14,Kalimantan Timur,nominal,False,2096,15089.500,True,1
+2026-09-14,Kalimantan Timur,nominal,True,74,284.920,True,1
+2026-09-14,Kalimantan Timur,high,False,19,440.440,True,1
+2026-09-14,Kalimantan Timur,high,True,0,0.000,True,1
+2026-09-14,Kalimantan Utara,low,False,5,55.910,True,1
+2026-09-14,Kalimantan Utara,low,True,0,0.000,True,1
+2026-09-14,Kalimantan Utara,nominal,False,204,1652.230,True,1
+2026-09-14,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-09-14,Kalimantan Utara,high,False,1,122.380,True,1
+2026-09-14,Kalimantan Utara,high,True,0,0.000,True,1
+2026-09-14,Nusa Tenggara Timur,low,False,201,1174.570,True,1
+2026-09-14,Nusa Tenggara Timur,low,True,3,37.370,True,1
+2026-09-14,Nusa Tenggara Timur,nominal,False,1040,5942.250,True,1
+2026-09-14,Nusa Tenggara Timur,nominal,True,23,274.500,True,1
+2026-09-14,Nusa Tenggara Timur,high,False,31,607.620,True,1
+2026-09-14,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-09-14,Papua,low,False,3,36.640,True,1
+2026-09-14,Papua,low,True,0,0.000,True,1
+2026-09-14,Papua,nominal,False,25,150.420,True,1
+2026-09-14,Papua,nominal,True,9,43.530,True,1
+2026-09-14,Papua,high,False,1,10.500,True,1
+2026-09-14,Papua,high,True,0,0.000,True,1
+2026-09-14,Papua Pegunungan,low,False,11,97.880,True,1
+2026-09-14,Papua Pegunungan,low,True,0,0.000,True,1
+2026-09-14,Papua Pegunungan,nominal,False,141,1404.370,True,1
+2026-09-14,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-09-14,Papua Pegunungan,high,False,9,197.350,True,1
+2026-09-14,Papua Pegunungan,high,True,0,0.000,True,1
+2026-09-14,Papua Selatan,low,False,22,664.600,True,1
+2026-09-14,Papua Selatan,low,True,0,0.000,True,1
+2026-09-14,Papua Selatan,nominal,False,1676,12895.910,True,1
+2026-09-14,Papua Selatan,nominal,True,0,0.000,True,1
+2026-09-14,Papua Selatan,high,False,44,619.960,True,1
+2026-09-14,Papua Selatan,high,True,0,0.000,True,1
+2026-09-14,Non-perbatasan,low,False,3098,49373.870,False,31
+2026-09-14,Non-perbatasan,low,True,53,670.300,False,31
+2026-09-14,Non-perbatasan,nominal,False,40298,284239.650,False,31
+2026-09-14,Non-perbatasan,nominal,True,704,2850.580,False,31
+2026-09-14,Non-perbatasan,high,False,1485,38139.110,False,31
+2026-09-14,Non-perbatasan,high,True,8,204.310,False,31
+2026-09-21,Kalimantan Barat,low,False,60,846.100,True,1
+2026-09-21,Kalimantan Barat,low,True,0,0.000,True,1
+2026-09-21,Kalimantan Barat,nominal,False,3744,21076.960,True,1
+2026-09-21,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-09-21,Kalimantan Barat,high,False,45,876.520,True,1
+2026-09-21,Kalimantan Barat,high,True,0,0.000,True,1
+2026-09-21,Kalimantan Timur,low,False,145,1841.800,True,1
+2026-09-21,Kalimantan Timur,low,True,1,11.340,True,1
+2026-09-21,Kalimantan Timur,nominal,False,3256,18389.990,True,1
+2026-09-21,Kalimantan Timur,nominal,True,131,436.540,True,1
+2026-09-21,Kalimantan Timur,high,False,91,1524.970,True,1
+2026-09-21,Kalimantan Timur,high,True,0,0.000,True,1
+2026-09-21,Kalimantan Utara,low,False,2,44.880,True,1
+2026-09-21,Kalimantan Utara,low,True,0,0.000,True,1
+2026-09-21,Kalimantan Utara,nominal,False,96,1060.090,True,1
+2026-09-21,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-09-21,Kalimantan Utara,high,False,2,19.620,True,1
+2026-09-21,Kalimantan Utara,high,True,0,0.000,True,1
+2026-09-21,Nusa Tenggara Timur,low,False,262,1532.630,True,1
+2026-09-21,Nusa Tenggara Timur,low,True,5,141.180,True,1
+2026-09-21,Nusa Tenggara Timur,nominal,False,1041,6254.100,True,1
+2026-09-21,Nusa Tenggara Timur,nominal,True,28,345.870,True,1
+2026-09-21,Nusa Tenggara Timur,high,False,16,213.250,True,1
+2026-09-21,Nusa Tenggara Timur,high,True,4,88.690,True,1
+2026-09-21,Papua,low,False,4,24.330,True,1
+2026-09-21,Papua,low,True,0,0.000,True,1
+2026-09-21,Papua,nominal,False,23,136.640,True,1
+2026-09-21,Papua,nominal,True,8,57.560,True,1
+2026-09-21,Papua,high,False,0,0.000,True,1
+2026-09-21,Papua,high,True,0,0.000,True,1
+2026-09-21,Papua Pegunungan,low,False,1,7.710,True,1
+2026-09-21,Papua Pegunungan,low,True,0,0.000,True,1
+2026-09-21,Papua Pegunungan,nominal,False,20,167.080,True,1
+2026-09-21,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-09-21,Papua Pegunungan,high,False,0,0.000,True,1
+2026-09-21,Papua Pegunungan,high,True,0,0.000,True,1
+2026-09-21,Papua Selatan,low,False,243,2925.970,True,1
+2026-09-21,Papua Selatan,low,True,0,0.000,True,1
+2026-09-21,Papua Selatan,nominal,False,4139,26517.770,True,1
+2026-09-21,Papua Selatan,nominal,True,0,0.000,True,1
+2026-09-21,Papua Selatan,high,False,193,3132.550,True,1
+2026-09-21,Papua Selatan,high,True,0,0.000,True,1
+2026-09-21,Non-perbatasan,low,False,1194,15333.820,False,31
+2026-09-21,Non-perbatasan,low,True,45,457.890,False,31
+2026-09-21,Non-perbatasan,nominal,False,31470,188751.770,False,31
+2026-09-21,Non-perbatasan,nominal,True,673,2605.800,False,31
+2026-09-21,Non-perbatasan,high,False,728,14681.570,False,31
+2026-09-21,Non-perbatasan,high,True,4,42.340,False,31
+2026-09-28,Kalimantan Barat,low,False,49,1378.740,True,1
+2026-09-28,Kalimantan Barat,low,True,0,0.000,True,1
+2026-09-28,Kalimantan Barat,nominal,False,1656,17983.380,True,1
+2026-09-28,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-09-28,Kalimantan Barat,high,False,182,4100.720,True,1
+2026-09-28,Kalimantan Barat,high,True,0,0.000,True,1
+2026-09-28,Kalimantan Timur,low,False,213,2643.330,True,1
+2026-09-28,Kalimantan Timur,low,True,3,13.600,True,1
+2026-09-28,Kalimantan Timur,nominal,False,2813,17310.150,True,1
+2026-09-28,Kalimantan Timur,nominal,True,133,429.360,True,1
+2026-09-28,Kalimantan Timur,high,False,72,1501.650,True,1
+2026-09-28,Kalimantan Timur,high,True,1,3.950,True,1
+2026-09-28,Kalimantan Utara,low,False,4,63.710,True,1
+2026-09-28,Kalimantan Utara,low,True,0,0.000,True,1
+2026-09-28,Kalimantan Utara,nominal,False,138,917.210,True,1
+2026-09-28,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-09-28,Kalimantan Utara,high,False,4,48.900,True,1
+2026-09-28,Kalimantan Utara,high,True,0,0.000,True,1
+2026-09-28,Nusa Tenggara Timur,low,False,130,668.120,True,1
+2026-09-28,Nusa Tenggara Timur,low,True,1,42.070,True,1
+2026-09-28,Nusa Tenggara Timur,nominal,False,765,4162.520,True,1
+2026-09-28,Nusa Tenggara Timur,nominal,True,29,253.410,True,1
+2026-09-28,Nusa Tenggara Timur,high,False,42,636.880,True,1
+2026-09-28,Nusa Tenggara Timur,high,True,2,23.510,True,1
+2026-09-28,Papua,low,False,2,10.530,True,1
+2026-09-28,Papua,low,True,0,0.000,True,1
+2026-09-28,Papua,nominal,False,13,64.700,True,1
+2026-09-28,Papua,nominal,True,9,57.620,True,1
+2026-09-28,Papua,high,False,0,0.000,True,1
+2026-09-28,Papua,high,True,0,0.000,True,1
+2026-09-28,Papua Pegunungan,low,False,0,0.000,True,1
+2026-09-28,Papua Pegunungan,low,True,0,0.000,True,1
+2026-09-28,Papua Pegunungan,nominal,False,17,335.490,True,1
+2026-09-28,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-09-28,Papua Pegunungan,high,False,0,0.000,True,1
+2026-09-28,Papua Pegunungan,high,True,0,0.000,True,1
+2026-09-28,Papua Selatan,low,False,588,6876.430,True,1
+2026-09-28,Papua Selatan,low,True,0,0.000,True,1
+2026-09-28,Papua Selatan,nominal,False,10329,72511.920,True,1
+2026-09-28,Papua Selatan,nominal,True,0,0.000,True,1
+2026-09-28,Papua Selatan,high,False,264,7824.350,True,1
+2026-09-28,Papua Selatan,high,True,0,0.000,True,1
+2026-09-28,Non-perbatasan,low,False,2305,27366.990,False,31
+2026-09-28,Non-perbatasan,low,True,56,436.590,False,31
+2026-09-28,Non-perbatasan,nominal,False,31850,199314.470,False,31
+2026-09-28,Non-perbatasan,nominal,True,613,2450.980,False,31
+2026-09-28,Non-perbatasan,high,False,1305,22286.830,False,31
+2026-09-28,Non-perbatasan,high,True,5,71.750,False,31
+2026-10-05,Kalimantan Barat,low,False,56,1071.200,True,1
+2026-10-05,Kalimantan Barat,low,True,0,0.000,True,1
+2026-10-05,Kalimantan Barat,nominal,False,2220,13429.600,True,1
+2026-10-05,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-10-05,Kalimantan Barat,high,False,65,1076.390,True,1
+2026-10-05,Kalimantan Barat,high,True,0,0.000,True,1
+2026-10-05,Kalimantan Timur,low,False,147,2048.890,True,1
+2026-10-05,Kalimantan Timur,low,True,2,8.660,True,1
+2026-10-05,Kalimantan Timur,nominal,False,1790,8244.680,True,1
+2026-10-05,Kalimantan Timur,nominal,True,84,204.340,True,1
+2026-10-05,Kalimantan Timur,high,False,20,1382.800,True,1
+2026-10-05,Kalimantan Timur,high,True,0,0.000,True,1
+2026-10-05,Kalimantan Utara,low,False,0,0.000,True,1
+2026-10-05,Kalimantan Utara,low,True,0,0.000,True,1
+2026-10-05,Kalimantan Utara,nominal,False,8,66.770,True,1
+2026-10-05,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-10-05,Kalimantan Utara,high,False,0,0.000,True,1
+2026-10-05,Kalimantan Utara,high,True,0,0.000,True,1
+2026-10-05,Nusa Tenggara Timur,low,False,209,1284.240,True,1
+2026-10-05,Nusa Tenggara Timur,low,True,2,18.510,True,1
+2026-10-05,Nusa Tenggara Timur,nominal,False,982,6241.400,True,1
+2026-10-05,Nusa Tenggara Timur,nominal,True,25,268.270,True,1
+2026-10-05,Nusa Tenggara Timur,high,False,16,206.210,True,1
+2026-10-05,Nusa Tenggara Timur,high,True,1,15.750,True,1
+2026-10-05,Papua,low,False,15,201.640,True,1
+2026-10-05,Papua,low,True,0,0.000,True,1
+2026-10-05,Papua,nominal,False,30,143.340,True,1
+2026-10-05,Papua,nominal,True,13,88.160,True,1
+2026-10-05,Papua,high,False,12,111.410,True,1
+2026-10-05,Papua,high,True,0,0.000,True,1
+2026-10-05,Papua Pegunungan,low,False,4,30.180,True,1
+2026-10-05,Papua Pegunungan,low,True,0,0.000,True,1
+2026-10-05,Papua Pegunungan,nominal,False,38,418.930,True,1
+2026-10-05,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-10-05,Papua Pegunungan,high,False,4,196.550,True,1
+2026-10-05,Papua Pegunungan,high,True,0,0.000,True,1
+2026-10-05,Papua Selatan,low,False,1264,17420.280,True,1
+2026-10-05,Papua Selatan,low,True,0,0.000,True,1
+2026-10-05,Papua Selatan,nominal,False,11298,95758.160,True,1
+2026-10-05,Papua Selatan,nominal,True,0,0.000,True,1
+2026-10-05,Papua Selatan,high,False,697,19375.770,True,1
+2026-10-05,Papua Selatan,high,True,0,0.000,True,1
+2026-10-05,Non-perbatasan,low,False,1961,24964.590,False,31
+2026-10-05,Non-perbatasan,low,True,33,405.580,False,31
+2026-10-05,Non-perbatasan,nominal,False,40021,216728.620,False,31
+2026-10-05,Non-perbatasan,nominal,True,507,1955.620,False,31
+2026-10-05,Non-perbatasan,high,False,1145,24467.810,False,31
+2026-10-05,Non-perbatasan,high,True,5,73.000,False,31
+2026-10-12,Kalimantan Barat,low,False,113,4586.460,True,1
+2026-10-12,Kalimantan Barat,low,True,0,0.000,True,1
+2026-10-12,Kalimantan Barat,nominal,False,2891,30873.790,True,1
+2026-10-12,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-10-12,Kalimantan Barat,high,False,117,5059.750,True,1
+2026-10-12,Kalimantan Barat,high,True,0,0.000,True,1
+2026-10-12,Kalimantan Timur,low,False,22,221.280,True,1
+2026-10-12,Kalimantan Timur,low,True,0,0.000,True,1
+2026-10-12,Kalimantan Timur,nominal,False,2011,10791.680,True,1
+2026-10-12,Kalimantan Timur,nominal,True,89,270.600,True,1
+2026-10-12,Kalimantan Timur,high,False,43,714.810,True,1
+2026-10-12,Kalimantan Timur,high,True,0,0.000,True,1
+2026-10-12,Kalimantan Utara,low,False,1,2.000,True,1
+2026-10-12,Kalimantan Utara,low,True,0,0.000,True,1
+2026-10-12,Kalimantan Utara,nominal,False,76,552.320,True,1
+2026-10-12,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-10-12,Kalimantan Utara,high,False,3,28.920,True,1
+2026-10-12,Kalimantan Utara,high,True,0,0.000,True,1
+2026-10-12,Nusa Tenggara Timur,low,False,257,1593.160,True,1
+2026-10-12,Nusa Tenggara Timur,low,True,1,15.450,True,1
+2026-10-12,Nusa Tenggara Timur,nominal,False,1256,7981.990,True,1
+2026-10-12,Nusa Tenggara Timur,nominal,True,17,119.680,True,1
+2026-10-12,Nusa Tenggara Timur,high,False,45,978.040,True,1
+2026-10-12,Nusa Tenggara Timur,high,True,2,21.100,True,1
+2026-10-12,Papua,low,False,3,24.070,True,1
+2026-10-12,Papua,low,True,0,0.000,True,1
+2026-10-12,Papua,nominal,False,25,102.300,True,1
+2026-10-12,Papua,nominal,True,7,55.790,True,1
+2026-10-12,Papua,high,False,0,0.000,True,1
+2026-10-12,Papua,high,True,0,0.000,True,1
+2026-10-12,Papua Pegunungan,low,False,21,625.840,True,1
+2026-10-12,Papua Pegunungan,low,True,0,0.000,True,1
+2026-10-12,Papua Pegunungan,nominal,False,303,3942.090,True,1
+2026-10-12,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-10-12,Papua Pegunungan,high,False,47,1763.220,True,1
+2026-10-12,Papua Pegunungan,high,True,0,0.000,True,1
+2026-10-12,Papua Selatan,low,False,234,3371.510,True,1
+2026-10-12,Papua Selatan,low,True,0,0.000,True,1
+2026-10-12,Papua Selatan,nominal,False,5435,26429.700,True,1
+2026-10-12,Papua Selatan,nominal,True,0,0.000,True,1
+2026-10-12,Papua Selatan,high,False,297,5957.250,True,1
+2026-10-12,Papua Selatan,high,True,0,0.000,True,1
+2026-10-12,Non-perbatasan,low,False,2029,33432.120,False,31
+2026-10-12,Non-perbatasan,low,True,40,364.760,False,31
+2026-10-12,Non-perbatasan,nominal,False,39923,260934.840,False,31
+2026-10-12,Non-perbatasan,nominal,True,541,2492.380,False,31
+2026-10-12,Non-perbatasan,high,False,1379,29108.520,False,31
+2026-10-12,Non-perbatasan,high,True,8,125.450,False,31
+2026-10-19,Kalimantan Barat,low,False,33,2080.280,True,1
+2026-10-19,Kalimantan Barat,low,True,0,0.000,True,1
+2026-10-19,Kalimantan Barat,nominal,False,2738,20355.850,True,1
+2026-10-19,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-10-19,Kalimantan Barat,high,False,140,3080.730,True,1
+2026-10-19,Kalimantan Barat,high,True,0,0.000,True,1
+2026-10-19,Kalimantan Timur,low,False,98,1731.290,True,1
+2026-10-19,Kalimantan Timur,low,True,2,16.520,True,1
+2026-10-19,Kalimantan Timur,nominal,False,1946,11240.530,True,1
+2026-10-19,Kalimantan Timur,nominal,True,131,437.840,True,1
+2026-10-19,Kalimantan Timur,high,False,22,748.470,True,1
+2026-10-19,Kalimantan Timur,high,True,1,5.050,True,1
+2026-10-19,Kalimantan Utara,low,False,1,16.910,True,1
+2026-10-19,Kalimantan Utara,low,True,0,0.000,True,1
+2026-10-19,Kalimantan Utara,nominal,False,30,273.860,True,1
+2026-10-19,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-10-19,Kalimantan Utara,high,False,0,0.000,True,1
+2026-10-19,Kalimantan Utara,high,True,0,0.000,True,1
+2026-10-19,Nusa Tenggara Timur,low,False,172,931.150,True,1
+2026-10-19,Nusa Tenggara Timur,low,True,1,7.580,True,1
+2026-10-19,Nusa Tenggara Timur,nominal,False,1055,6817.770,True,1
+2026-10-19,Nusa Tenggara Timur,nominal,True,26,180.320,True,1
+2026-10-19,Nusa Tenggara Timur,high,False,50,644.890,True,1
+2026-10-19,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-10-19,Papua,low,False,0,0.000,True,1
+2026-10-19,Papua,low,True,0,0.000,True,1
+2026-10-19,Papua,nominal,False,31,172.870,True,1
+2026-10-19,Papua,nominal,True,14,88.330,True,1
+2026-10-19,Papua,high,False,0,0.000,True,1
+2026-10-19,Papua,high,True,0,0.000,True,1
+2026-10-19,Papua Pegunungan,low,False,32,1010.410,True,1
+2026-10-19,Papua Pegunungan,low,True,0,0.000,True,1
+2026-10-19,Papua Pegunungan,nominal,False,445,5921.630,True,1
+2026-10-19,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-10-19,Papua Pegunungan,high,False,36,1297.840,True,1
+2026-10-19,Papua Pegunungan,high,True,0,0.000,True,1
+2026-10-19,Papua Selatan,low,False,408,2427.390,True,1
+2026-10-19,Papua Selatan,low,True,0,0.000,True,1
+2026-10-19,Papua Selatan,nominal,False,5672,29628.580,True,1
+2026-10-19,Papua Selatan,nominal,True,0,0.000,True,1
+2026-10-19,Papua Selatan,high,False,140,2232.750,True,1
+2026-10-19,Papua Selatan,high,True,0,0.000,True,1
+2026-10-19,Non-perbatasan,low,False,1751,24339.000,False,31
+2026-10-19,Non-perbatasan,low,True,44,420.420,False,31
+2026-10-19,Non-perbatasan,nominal,False,40303,241190.900,False,31
+2026-10-19,Non-perbatasan,nominal,True,605,2476.020,False,31
+2026-10-19,Non-perbatasan,high,False,1113,26350.390,False,31
+2026-10-19,Non-perbatasan,high,True,11,154.470,False,31
+2026-10-26,Kalimantan Barat,low,False,2,12.130,True,1
+2026-10-26,Kalimantan Barat,low,True,0,0.000,True,1
+2026-10-26,Kalimantan Barat,nominal,False,139,1273.780,True,1
+2026-10-26,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-10-26,Kalimantan Barat,high,False,1,24.860,True,1
+2026-10-26,Kalimantan Barat,high,True,0,0.000,True,1
+2026-10-26,Kalimantan Timur,low,False,83,1946.380,True,1
+2026-10-26,Kalimantan Timur,low,True,2,6.680,True,1
+2026-10-26,Kalimantan Timur,nominal,False,1774,10610.890,True,1
+2026-10-26,Kalimantan Timur,nominal,True,91,231.760,True,1
+2026-10-26,Kalimantan Timur,high,False,28,431.550,True,1
+2026-10-26,Kalimantan Timur,high,True,0,0.000,True,1
+2026-10-26,Kalimantan Utara,low,False,1,20.630,True,1
+2026-10-26,Kalimantan Utara,low,True,0,0.000,True,1
+2026-10-26,Kalimantan Utara,nominal,False,55,530.040,True,1
+2026-10-26,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-10-26,Kalimantan Utara,high,False,2,38.350,True,1
+2026-10-26,Kalimantan Utara,high,True,0,0.000,True,1
+2026-10-26,Nusa Tenggara Timur,low,False,102,512.420,True,1
+2026-10-26,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-10-26,Nusa Tenggara Timur,nominal,False,706,4442.070,True,1
+2026-10-26,Nusa Tenggara Timur,nominal,True,21,103.460,True,1
+2026-10-26,Nusa Tenggara Timur,high,False,4,57.050,True,1
+2026-10-26,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-10-26,Papua,low,False,1,3.390,True,1
+2026-10-26,Papua,low,True,0,0.000,True,1
+2026-10-26,Papua,nominal,False,8,52.690,True,1
+2026-10-26,Papua,nominal,True,5,51.190,True,1
+2026-10-26,Papua,high,False,0,0.000,True,1
+2026-10-26,Papua,high,True,0,0.000,True,1
+2026-10-26,Papua Pegunungan,low,False,4,38.300,True,1
+2026-10-26,Papua Pegunungan,low,True,0,0.000,True,1
+2026-10-26,Papua Pegunungan,nominal,False,43,358.650,True,1
+2026-10-26,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-10-26,Papua Pegunungan,high,False,1,12.050,True,1
+2026-10-26,Papua Pegunungan,high,True,0,0.000,True,1
+2026-10-26,Papua Selatan,low,False,159,1815.370,True,1
+2026-10-26,Papua Selatan,low,True,0,0.000,True,1
+2026-10-26,Papua Selatan,nominal,False,2814,16387.970,True,1
+2026-10-26,Papua Selatan,nominal,True,0,0.000,True,1
+2026-10-26,Papua Selatan,high,False,196,3501.870,True,1
+2026-10-26,Papua Selatan,high,True,0,0.000,True,1
+2026-10-26,Non-perbatasan,low,False,394,3772.350,False,31
+2026-10-26,Non-perbatasan,low,True,29,337.680,False,31
+2026-10-26,Non-perbatasan,nominal,False,6725,37858.100,False,31
+2026-10-26,Non-perbatasan,nominal,True,451,2225.080,False,31
+2026-10-26,Non-perbatasan,high,False,112,2183.880,False,31
+2026-10-26,Non-perbatasan,high,True,2,39.440,False,31
+2026-11-02,Kalimantan Barat,low,False,0,0.000,True,1
+2026-11-02,Kalimantan Barat,low,True,0,0.000,True,1
+2026-11-02,Kalimantan Barat,nominal,False,65,317.640,True,1
+2026-11-02,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-11-02,Kalimantan Barat,high,False,4,60.000,True,1
+2026-11-02,Kalimantan Barat,high,True,0,0.000,True,1
+2026-11-02,Kalimantan Timur,low,False,25,631.900,True,1
+2026-11-02,Kalimantan Timur,low,True,0,0.000,True,1
+2026-11-02,Kalimantan Timur,nominal,False,847,4414.960,True,1
+2026-11-02,Kalimantan Timur,nominal,True,127,341.060,True,1
+2026-11-02,Kalimantan Timur,high,False,23,320.700,True,1
+2026-11-02,Kalimantan Timur,high,True,2,17.460,True,1
+2026-11-02,Kalimantan Utara,low,False,0,0.000,True,1
+2026-11-02,Kalimantan Utara,low,True,0,0.000,True,1
+2026-11-02,Kalimantan Utara,nominal,False,70,335.890,True,1
+2026-11-02,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-11-02,Kalimantan Utara,high,False,1,5.830,True,1
+2026-11-02,Kalimantan Utara,high,True,0,0.000,True,1
+2026-11-02,Nusa Tenggara Timur,low,False,145,639.270,True,1
+2026-11-02,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-11-02,Nusa Tenggara Timur,nominal,False,572,3174.390,True,1
+2026-11-02,Nusa Tenggara Timur,nominal,True,24,255.700,True,1
+2026-11-02,Nusa Tenggara Timur,high,False,20,223.530,True,1
+2026-11-02,Nusa Tenggara Timur,high,True,3,35.570,True,1
+2026-11-02,Papua,low,False,0,0.000,True,1
+2026-11-02,Papua,low,True,0,0.000,True,1
+2026-11-02,Papua,nominal,False,19,89.080,True,1
+2026-11-02,Papua,nominal,True,12,73.300,True,1
+2026-11-02,Papua,high,False,0,0.000,True,1
+2026-11-02,Papua,high,True,0,0.000,True,1
+2026-11-02,Papua Pegunungan,low,False,1,25.280,True,1
+2026-11-02,Papua Pegunungan,low,True,0,0.000,True,1
+2026-11-02,Papua Pegunungan,nominal,False,33,562.720,True,1
+2026-11-02,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-11-02,Papua Pegunungan,high,False,3,99.670,True,1
+2026-11-02,Papua Pegunungan,high,True,0,0.000,True,1
+2026-11-02,Papua Selatan,low,False,534,4635.330,True,1
+2026-11-02,Papua Selatan,low,True,0,0.000,True,1
+2026-11-02,Papua Selatan,nominal,False,3077,20123.460,True,1
+2026-11-02,Papua Selatan,nominal,True,0,0.000,True,1
+2026-11-02,Papua Selatan,high,False,71,1753.850,True,1
+2026-11-02,Papua Selatan,high,True,0,0.000,True,1
+2026-11-02,Non-perbatasan,low,False,412,3474.380,False,31
+2026-11-02,Non-perbatasan,low,True,18,122.490,False,31
+2026-11-02,Non-perbatasan,nominal,False,8085,44127.190,False,31
+2026-11-02,Non-perbatasan,nominal,True,571,2001.940,False,31
+2026-11-02,Non-perbatasan,high,False,169,2763.180,False,31
+2026-11-02,Non-perbatasan,high,True,5,94.420,False,31
+2026-11-09,Kalimantan Barat,low,False,0,0.000,True,1
+2026-11-09,Kalimantan Barat,low,True,0,0.000,True,1
+2026-11-09,Kalimantan Barat,nominal,False,48,570.900,True,1
+2026-11-09,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-11-09,Kalimantan Barat,high,False,0,0.000,True,1
+2026-11-09,Kalimantan Barat,high,True,0,0.000,True,1
+2026-11-09,Kalimantan Timur,low,False,28,976.210,True,1
+2026-11-09,Kalimantan Timur,low,True,0,0.000,True,1
+2026-11-09,Kalimantan Timur,nominal,False,688,4632.200,True,1
+2026-11-09,Kalimantan Timur,nominal,True,100,240.390,True,1
+2026-11-09,Kalimantan Timur,high,False,17,259.170,True,1
+2026-11-09,Kalimantan Timur,high,True,0,0.000,True,1
+2026-11-09,Kalimantan Utara,low,False,0,0.000,True,1
+2026-11-09,Kalimantan Utara,low,True,0,0.000,True,1
+2026-11-09,Kalimantan Utara,nominal,False,11,40.220,True,1
+2026-11-09,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-11-09,Kalimantan Utara,high,False,3,38.480,True,1
+2026-11-09,Kalimantan Utara,high,True,0,0.000,True,1
+2026-11-09,Nusa Tenggara Timur,low,False,73,374.260,True,1
+2026-11-09,Nusa Tenggara Timur,low,True,1,9.160,True,1
+2026-11-09,Nusa Tenggara Timur,nominal,False,332,1952.290,True,1
+2026-11-09,Nusa Tenggara Timur,nominal,True,14,94.710,True,1
+2026-11-09,Nusa Tenggara Timur,high,False,7,220.070,True,1
+2026-11-09,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-11-09,Papua,low,False,0,0.000,True,1
+2026-11-09,Papua,low,True,0,0.000,True,1
+2026-11-09,Papua,nominal,False,16,170.230,True,1
+2026-11-09,Papua,nominal,True,5,18.750,True,1
+2026-11-09,Papua,high,False,0,0.000,True,1
+2026-11-09,Papua,high,True,0,0.000,True,1
+2026-11-09,Papua Pegunungan,low,False,0,0.000,True,1
+2026-11-09,Papua Pegunungan,low,True,0,0.000,True,1
+2026-11-09,Papua Pegunungan,nominal,False,12,101.860,True,1
+2026-11-09,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-11-09,Papua Pegunungan,high,False,2,41.160,True,1
+2026-11-09,Papua Pegunungan,high,True,0,0.000,True,1
+2026-11-09,Papua Selatan,low,False,199,2126.260,True,1
+2026-11-09,Papua Selatan,low,True,0,0.000,True,1
+2026-11-09,Papua Selatan,nominal,False,1262,7769.720,True,1
+2026-11-09,Papua Selatan,nominal,True,0,0.000,True,1
+2026-11-09,Papua Selatan,high,False,17,631.420,True,1
+2026-11-09,Papua Selatan,high,True,0,0.000,True,1
+2026-11-09,Non-perbatasan,low,False,169,2098.080,False,31
+2026-11-09,Non-perbatasan,low,True,18,155.760,False,31
+2026-11-09,Non-perbatasan,nominal,False,2739,16479.940,False,31
+2026-11-09,Non-perbatasan,nominal,True,389,1868.920,False,31
+2026-11-09,Non-perbatasan,high,False,46,784.820,False,31
+2026-11-09,Non-perbatasan,high,True,2,52.570,False,31
+2026-11-16,Kalimantan Barat,low,False,0,0.000,True,1
+2026-11-16,Kalimantan Barat,low,True,0,0.000,True,1
+2026-11-16,Kalimantan Barat,nominal,False,21,304.090,True,1
+2026-11-16,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-11-16,Kalimantan Barat,high,False,0,0.000,True,1
+2026-11-16,Kalimantan Barat,high,True,0,0.000,True,1
+2026-11-16,Kalimantan Timur,low,False,50,465.330,True,1
+2026-11-16,Kalimantan Timur,low,True,0,0.000,True,1
+2026-11-16,Kalimantan Timur,nominal,False,969,5828.640,True,1
+2026-11-16,Kalimantan Timur,nominal,True,93,237.980,True,1
+2026-11-16,Kalimantan Timur,high,False,3,27.100,True,1
+2026-11-16,Kalimantan Timur,high,True,0,0.000,True,1
+2026-11-16,Kalimantan Utara,low,False,0,0.000,True,1
+2026-11-16,Kalimantan Utara,low,True,0,0.000,True,1
+2026-11-16,Kalimantan Utara,nominal,False,23,122.070,True,1
+2026-11-16,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-11-16,Kalimantan Utara,high,False,0,0.000,True,1
+2026-11-16,Kalimantan Utara,high,True,0,0.000,True,1
+2026-11-16,Nusa Tenggara Timur,low,False,7,29.180,True,1
+2026-11-16,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-11-16,Nusa Tenggara Timur,nominal,False,130,654.860,True,1
+2026-11-16,Nusa Tenggara Timur,nominal,True,11,39.360,True,1
+2026-11-16,Nusa Tenggara Timur,high,False,6,73.490,True,1
+2026-11-16,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-11-16,Papua,low,False,1,3.030,True,1
+2026-11-16,Papua,low,True,0,0.000,True,1
+2026-11-16,Papua,nominal,False,9,18.350,True,1
+2026-11-16,Papua,nominal,True,3,19.620,True,1
+2026-11-16,Papua,high,False,0,0.000,True,1
+2026-11-16,Papua,high,True,0,0.000,True,1
+2026-11-16,Papua Pegunungan,low,False,0,0.000,True,1
+2026-11-16,Papua Pegunungan,low,True,0,0.000,True,1
+2026-11-16,Papua Pegunungan,nominal,False,2,8.170,True,1
+2026-11-16,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-11-16,Papua Pegunungan,high,False,0,0.000,True,1
+2026-11-16,Papua Pegunungan,high,True,0,0.000,True,1
+2026-11-16,Papua Selatan,low,False,154,1455.050,True,1
+2026-11-16,Papua Selatan,low,True,0,0.000,True,1
+2026-11-16,Papua Selatan,nominal,False,726,5522.370,True,1
+2026-11-16,Papua Selatan,nominal,True,0,0.000,True,1
+2026-11-16,Papua Selatan,high,False,4,40.510,True,1
+2026-11-16,Papua Selatan,high,True,0,0.000,True,1
+2026-11-16,Non-perbatasan,low,False,59,553.490,False,31
+2026-11-16,Non-perbatasan,low,True,3,13.010,False,31
+2026-11-16,Non-perbatasan,nominal,False,1237,7136.310,False,31
+2026-11-16,Non-perbatasan,nominal,True,289,1233.170,False,31
+2026-11-16,Non-perbatasan,high,False,20,311.130,False,31
+2026-11-16,Non-perbatasan,high,True,2,19.210,False,31
+2026-11-23,Kalimantan Barat,low,False,0,0.000,True,1
+2026-11-23,Kalimantan Barat,low,True,0,0.000,True,1
+2026-11-23,Kalimantan Barat,nominal,False,46,307.840,True,1
+2026-11-23,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-11-23,Kalimantan Barat,high,False,0,0.000,True,1
+2026-11-23,Kalimantan Barat,high,True,0,0.000,True,1
+2026-11-23,Kalimantan Timur,low,False,5,35.900,True,1
+2026-11-23,Kalimantan Timur,low,True,0,0.000,True,1
+2026-11-23,Kalimantan Timur,nominal,False,280,1593.620,True,1
+2026-11-23,Kalimantan Timur,nominal,True,56,215.810,True,1
+2026-11-23,Kalimantan Timur,high,False,5,84.180,True,1
+2026-11-23,Kalimantan Timur,high,True,0,0.000,True,1
+2026-11-23,Kalimantan Utara,low,False,0,0.000,True,1
+2026-11-23,Kalimantan Utara,low,True,0,0.000,True,1
+2026-11-23,Kalimantan Utara,nominal,False,4,13.460,True,1
+2026-11-23,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-11-23,Kalimantan Utara,high,False,0,0.000,True,1
+2026-11-23,Kalimantan Utara,high,True,0,0.000,True,1
+2026-11-23,Nusa Tenggara Timur,low,False,13,147.620,True,1
+2026-11-23,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-11-23,Nusa Tenggara Timur,nominal,False,100,720.860,True,1
+2026-11-23,Nusa Tenggara Timur,nominal,True,5,16.890,True,1
+2026-11-23,Nusa Tenggara Timur,high,False,1,15.900,True,1
+2026-11-23,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-11-23,Papua,low,False,0,0.000,True,1
+2026-11-23,Papua,low,True,0,0.000,True,1
+2026-11-23,Papua,nominal,False,15,86.060,True,1
+2026-11-23,Papua,nominal,True,3,9.580,True,1
+2026-11-23,Papua,high,False,0,0.000,True,1
+2026-11-23,Papua,high,True,0,0.000,True,1
+2026-11-23,Papua Pegunungan,low,False,1,26.460,True,1
+2026-11-23,Papua Pegunungan,low,True,0,0.000,True,1
+2026-11-23,Papua Pegunungan,nominal,False,19,232.730,True,1
+2026-11-23,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-11-23,Papua Pegunungan,high,False,0,0.000,True,1
+2026-11-23,Papua Pegunungan,high,True,0,0.000,True,1
+2026-11-23,Papua Selatan,low,False,338,3098.900,True,1
+2026-11-23,Papua Selatan,low,True,0,0.000,True,1
+2026-11-23,Papua Selatan,nominal,False,2601,18329.280,True,1
+2026-11-23,Papua Selatan,nominal,True,0,0.000,True,1
+2026-11-23,Papua Selatan,high,False,42,791.060,True,1
+2026-11-23,Papua Selatan,high,True,0,0.000,True,1
+2026-11-23,Non-perbatasan,low,False,61,742.650,False,31
+2026-11-23,Non-perbatasan,low,True,6,48.180,False,31
+2026-11-23,Non-perbatasan,nominal,False,1407,7977.650,False,31
+2026-11-23,Non-perbatasan,nominal,True,354,1497.610,False,31
+2026-11-23,Non-perbatasan,high,False,13,152.050,False,31
+2026-11-23,Non-perbatasan,high,True,2,21.740,False,31
+2026-11-30,Kalimantan Barat,low,False,0,0.000,True,1
+2026-11-30,Kalimantan Barat,low,True,0,0.000,True,1
+2026-11-30,Kalimantan Barat,nominal,False,19,130.680,True,1
+2026-11-30,Kalimantan Barat,nominal,True,0,0.000,True,1
+2026-11-30,Kalimantan Barat,high,False,0,0.000,True,1
+2026-11-30,Kalimantan Barat,high,True,0,0.000,True,1
+2026-11-30,Kalimantan Timur,low,False,10,182.120,True,1
+2026-11-30,Kalimantan Timur,low,True,0,0.000,True,1
+2026-11-30,Kalimantan Timur,nominal,False,318,1921.830,True,1
+2026-11-30,Kalimantan Timur,nominal,True,56,133.130,True,1
+2026-11-30,Kalimantan Timur,high,False,6,70.390,True,1
+2026-11-30,Kalimantan Timur,high,True,0,0.000,True,1
+2026-11-30,Kalimantan Utara,low,False,0,0.000,True,1
+2026-11-30,Kalimantan Utara,low,True,0,0.000,True,1
+2026-11-30,Kalimantan Utara,nominal,False,25,139.950,True,1
+2026-11-30,Kalimantan Utara,nominal,True,0,0.000,True,1
+2026-11-30,Kalimantan Utara,high,False,0,0.000,True,1
+2026-11-30,Kalimantan Utara,high,True,0,0.000,True,1
+2026-11-30,Nusa Tenggara Timur,low,False,8,30.660,True,1
+2026-11-30,Nusa Tenggara Timur,low,True,0,0.000,True,1
+2026-11-30,Nusa Tenggara Timur,nominal,False,28,124.650,True,1
+2026-11-30,Nusa Tenggara Timur,nominal,True,12,26.220,True,1
+2026-11-30,Nusa Tenggara Timur,high,False,0,0.000,True,1
+2026-11-30,Nusa Tenggara Timur,high,True,0,0.000,True,1
+2026-11-30,Papua,low,False,0,0.000,True,1
+2026-11-30,Papua,low,True,0,0.000,True,1
+2026-11-30,Papua,nominal,False,11,54.750,True,1
+2026-11-30,Papua,nominal,True,13,60.400,True,1
+2026-11-30,Papua,high,False,0,0.000,True,1
+2026-11-30,Papua,high,True,0,0.000,True,1
+2026-11-30,Papua Pegunungan,low,False,1,5.880,True,1
+2026-11-30,Papua Pegunungan,low,True,0,0.000,True,1
+2026-11-30,Papua Pegunungan,nominal,False,4,24.100,True,1
+2026-11-30,Papua Pegunungan,nominal,True,0,0.000,True,1
+2026-11-30,Papua Pegunungan,high,False,0,0.000,True,1
+2026-11-30,Papua Pegunungan,high,True,0,0.000,True,1
+2026-11-30,Papua Selatan,low,False,20,163.080,True,1
+2026-11-30,Papua Selatan,low,True,0,0.000,True,1
+2026-11-30,Papua Selatan,nominal,False,1081,7347.360,True,1
+2026-11-30,Papua Selatan,nominal,True,0,0.000,True,1
+2026-11-30,Papua Selatan,high,False,26,343.310,True,1
+2026-11-30,Papua Selatan,high,True,0,0.000,True,1
+2026-11-30,Non-perbatasan,low,False,28,287.240,False,31
+2026-11-30,Non-perbatasan,low,True,6,56.040,False,31
+2026-11-30,Non-perbatasan,nominal,False,920,5869.830,False,31
+2026-11-30,Non-perbatasan,nominal,True,300,1108.080,False,31
+2026-11-30,Non-perbatasan,high,False,4,73.820,False,31
+2026-11-30,Non-perbatasan,high,True,3,26.200,False,31

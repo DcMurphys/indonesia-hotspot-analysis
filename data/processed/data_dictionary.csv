@@ -1,0 +1,30 @@
+kolom,tipe,deskripsi,contoh
+acq_datetime_utc,datetime64[us],Waktu akuisisi satelit (UTC),2026-06-01 03:22:00
+acq_datetime_local,datetime64[us],Waktu akuisisi menurut zona waktu provinsi (WIB/WITA/WIT),2026-06-01 12:22:00
+local_date,datetime64[us],Tanggal lokal; dasar seluruh agregasi harian/mingguan/bulanan,2026-06-01 00:00:00
+week_start,datetime64[us],Senin awal minggu (minggu ISO) dari local_date,2026-06-01 00:00:00
+iso_week,str,"Label minggu ISO, mis. 2026-W41",2026-W23
+month,str,Bulan dari local_date (YYYY-MM),2026-06
+local_hour,int32,Jam lokal akuisisi (0-23),12
+daynight,category,Siang/Malam menurut flag FIRMS,Siang
+latitude,float64,Lintang pusat piksel (derajat),-8.45746
+longitude,float64,Bujur pusat piksel (derajat),140.9182
+province,category,Provinsi hasil penetapan dari koordinat (38 provinsi),Papua Selatan
+province_id,category,Kode ISO 3166-2:ID provinsi,ID-PS
+island_group,category,Kelompok pulau besar dari kode wilayah Kemendagri,Papua
+timezone,category,Zona waktu provinsi,WIT
+is_border,bool,Provinsi berbatasan darat dengan negara lain (7 provinsi),True
+assign_method,category,Cara penetapan provinsi: polygon atau provinsi terdekat <= 5 km,polygon
+dist_to_province_km,float64,Jarak ke polygon provinsi (0 bila di dalam polygon),0.0
+conf_class,category,Tingkat keyakinan deteksi VIIRS: low/nominal/high,nominal
+frp,float64,Fire Radiative Power asli (MW),2.83
+frp_capped,float64,FRP dipotong di persentil 99% deteksi non-statis (58.38 MW); untuk rata-rata,2.83
+frp_class,category,"Kelas FRP deskriptif: <5, 5-15, 15-50, >=50 MW",<5 MW
+bright_ti4,float64,Brightness temperature kanal I4 (K); jenuh pada 367 K,333.83
+ti4_saturated,bool,True bila bright_ti4 mencapai nilai saturasi,False
+scan,float64,Ukuran piksel arah scan (km),0.59
+track,float64,Ukuran piksel arah lintasan (km),0.7
+source,category,Produk FIRMS: SP (standard processing) atau NRT (near real-time),SP
+fire_type,Int8,"Tipe FIRMS (hanya SP): 0 vegetasi, 1 gunung api, 2 sumber statis darat, 3 lepas pantai; kosong untuk NRT",0
+is_static_source,boolean,True bila fire_type 1-3 atau lokasi persisten; bukan karhutla,False
+static_reason,category,Dasar penandaan sumber statis,

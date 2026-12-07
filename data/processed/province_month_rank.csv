@@ -1,0 +1,533 @@
+month,province,n_hotspot,rank,rank_prev_month,rank_change,share_pct,scenario,province_id,island_group,is_border,is_top10,is_partial_month
+2026-06,Aceh,148,13,,,2.393,tanpa sumber statis,ID-AC,Sumatera,False,False,False
+2026-06,Bali,4,36,,,0.065,tanpa sumber statis,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-06,Banten,26,32,,,0.420,tanpa sumber statis,ID-BT,Jawa,False,False,False
+2026-06,Bengkulu,102,18,,,1.649,tanpa sumber statis,ID-BE,Sumatera,False,False,False
+2026-06,Gorontalo,35,30,,,0.566,tanpa sumber statis,ID-GO,Sulawesi,False,False,False
+2026-06,Jakarta Raya,0,38,,,0.000,tanpa sumber statis,ID-JK,Jawa,False,False,False
+2026-06,Jambi,138,15,,,2.232,tanpa sumber statis,ID-JA,Sumatera,False,False,False
+2026-06,Jawa Barat,91,20,,,1.472,tanpa sumber statis,ID-JB,Jawa,False,False,False
+2026-06,Jawa Tengah,116,17,,,1.876,tanpa sumber statis,ID-JT,Jawa,False,False,False
+2026-06,Jawa Timur,425,4,,,6.873,tanpa sumber statis,ID-JI,Jawa,False,True,False
+2026-06,Kalimantan Barat,383,5,,,6.193,tanpa sumber statis,ID-KB,Kalimantan,True,True,False
+2026-06,Kalimantan Selatan,86,21,,,1.391,tanpa sumber statis,ID-KS,Kalimantan,False,False,False
+2026-06,Kalimantan Tengah,168,10,,,2.717,tanpa sumber statis,ID-KT,Kalimantan,False,True,False
+2026-06,Kalimantan Timur,476,3,,,7.697,tanpa sumber statis,ID-KI,Kalimantan,True,True,False
+2026-06,Kalimantan Utara,75,23,,,1.213,tanpa sumber statis,ID-KU,Kalimantan,True,False,False
+2026-06,Kepulauan Bangka Belitung,175,9,,,2.830,tanpa sumber statis,ID-BB,Sumatera,False,True,False
+2026-06,Kepulauan Riau,6,35,,,0.097,tanpa sumber statis,ID-KR,Sumatera,False,False,False
+2026-06,Lampung,68,24,,,1.100,tanpa sumber statis,ID-LA,Sumatera,False,False,False
+2026-06,Maluku,245,8,,,3.962,tanpa sumber statis,ID-MA,Maluku,False,True,False
+2026-06,Maluku Utara,45,29,,,0.728,tanpa sumber statis,ID-MU,Maluku,False,False,False
+2026-06,Nusa Tenggara Barat,352,6,,,5.692,tanpa sumber statis,ID-NB,Bali & Nusa Tenggara,False,True,False
+2026-06,Nusa Tenggara Timur,550,2,,,8.894,tanpa sumber statis,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-06,Papua,27,31,,,0.437,tanpa sumber statis,ID-PA,Papua,True,False,False
+2026-06,Papua Barat,49,28,,,0.792,tanpa sumber statis,ID-PB,Papua,False,False,False
+2026-06,Papua Barat Daya,22,33,,,0.356,tanpa sumber statis,ID-PD,Papua,False,False,False
+2026-06,Papua Pegunungan,160,11,,,2.587,tanpa sumber statis,ID-PE,Papua,True,False,False
+2026-06,Papua Selatan,1088,1,,,17.594,tanpa sumber statis,ID-PS,Papua,True,True,False
+2026-06,Papua Tengah,54,27,,,0.873,tanpa sumber statis,ID-PT,Papua,False,False,False
+2026-06,Riau,145,14,,,2.345,tanpa sumber statis,ID-RI,Sumatera,False,False,False
+2026-06,Sulawesi Barat,58,25,,,0.938,tanpa sumber statis,ID-SR,Sulawesi,False,False,False
+2026-06,Sulawesi Selatan,102,18,,,1.649,tanpa sumber statis,ID-SN,Sulawesi,False,False,False
+2026-06,Sulawesi Tengah,126,16,,,2.038,tanpa sumber statis,ID-ST,Sulawesi,False,False,False
+2026-06,Sulawesi Tenggara,56,26,,,0.906,tanpa sumber statis,ID-SG,Sulawesi,False,False,False
+2026-06,Sulawesi Utara,21,34,,,0.340,tanpa sumber statis,ID-SA,Sulawesi,False,False,False
+2026-06,Sumatera Barat,151,12,,,2.442,tanpa sumber statis,ID-SB,Sumatera,False,False,False
+2026-06,Sumatera Selatan,324,7,,,5.239,tanpa sumber statis,ID-SS,Sumatera,False,True,False
+2026-06,Sumatera Utara,86,21,,,1.391,tanpa sumber statis,ID-SU,Sumatera,False,False,False
+2026-06,Yogyakarta,1,37,,,0.016,tanpa sumber statis,ID-YO,Jawa,False,False,False
+2026-07,Aceh,533,13,13,0,2.209,tanpa sumber statis,ID-AC,Sumatera,False,False,False
+2026-07,Bali,8,37,36,-1,0.033,tanpa sumber statis,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-07,Banten,100,30,32,2,0.414,tanpa sumber statis,ID-BT,Jawa,False,False,False
+2026-07,Bengkulu,174,26,18,-8,0.721,tanpa sumber statis,ID-BE,Sumatera,False,False,False
+2026-07,Gorontalo,118,29,30,1,0.489,tanpa sumber statis,ID-GO,Sulawesi,False,False,False
+2026-07,Jakarta Raya,3,38,38,0,0.012,tanpa sumber statis,ID-JK,Jawa,False,False,False
+2026-07,Jambi,227,22,15,-7,0.941,tanpa sumber statis,ID-JA,Sumatera,False,False,False
+2026-07,Jawa Barat,403,14,20,6,1.670,tanpa sumber statis,ID-JB,Jawa,False,False,False
+2026-07,Jawa Tengah,566,12,17,5,2.345,tanpa sumber statis,ID-JT,Jawa,False,False,False
+2026-07,Jawa Timur,1420,5,4,-1,5.884,tanpa sumber statis,ID-JI,Jawa,False,True,False
+2026-07,Kalimantan Barat,4346,2,5,3,18.009,tanpa sumber statis,ID-KB,Kalimantan,True,True,False
+2026-07,Kalimantan Selatan,736,10,21,11,3.050,tanpa sumber statis,ID-KS,Kalimantan,False,True,False
+2026-07,Kalimantan Tengah,1528,3,10,7,6.332,tanpa sumber statis,ID-KT,Kalimantan,False,True,False
+2026-07,Kalimantan Timur,1004,6,3,-3,4.160,tanpa sumber statis,ID-KI,Kalimantan,True,True,False
+2026-07,Kalimantan Utara,57,33,23,-10,0.236,tanpa sumber statis,ID-KU,Kalimantan,True,False,False
+2026-07,Kepulauan Bangka Belitung,588,11,9,-2,2.436,tanpa sumber statis,ID-BB,Sumatera,False,False,False
+2026-07,Kepulauan Riau,29,35,35,0,0.120,tanpa sumber statis,ID-KR,Sumatera,False,False,False
+2026-07,Lampung,313,18,24,6,1.297,tanpa sumber statis,ID-LA,Sumatera,False,False,False
+2026-07,Maluku,905,7,8,1,3.750,tanpa sumber statis,ID-MA,Maluku,False,True,False
+2026-07,Maluku Utara,179,25,29,4,0.742,tanpa sumber statis,ID-MU,Maluku,False,False,False
+2026-07,Nusa Tenggara Barat,795,9,6,-3,3.294,tanpa sumber statis,ID-NB,Bali & Nusa Tenggara,False,True,False
+2026-07,Nusa Tenggara Timur,1453,4,2,-2,6.021,tanpa sumber statis,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-07,Papua,83,32,31,-1,0.344,tanpa sumber statis,ID-PA,Papua,True,False,False
+2026-07,Papua Barat,171,27,28,1,0.709,tanpa sumber statis,ID-PB,Papua,False,False,False
+2026-07,Papua Barat Daya,90,31,33,2,0.373,tanpa sumber statis,ID-PD,Papua,False,False,False
+2026-07,Papua Pegunungan,338,17,11,-6,1.401,tanpa sumber statis,ID-PE,Papua,True,False,False
+2026-07,Papua Selatan,4951,1,1,0,20.515,tanpa sumber statis,ID-PS,Papua,True,True,False
+2026-07,Papua Tengah,342,16,27,11,1.417,tanpa sumber statis,ID-PT,Papua,False,False,False
+2026-07,Riau,157,28,14,-14,0.651,tanpa sumber statis,ID-RI,Sumatera,False,False,False
+2026-07,Sulawesi Barat,267,21,25,4,1.106,tanpa sumber statis,ID-SR,Sulawesi,False,False,False
+2026-07,Sulawesi Selatan,290,19,18,-1,1.202,tanpa sumber statis,ID-SN,Sulawesi,False,False,False
+2026-07,Sulawesi Tengah,344,15,16,1,1.425,tanpa sumber statis,ID-ST,Sulawesi,False,False,False
+2026-07,Sulawesi Tenggara,270,20,26,6,1.119,tanpa sumber statis,ID-SG,Sulawesi,False,False,False
+2026-07,Sulawesi Utara,48,34,34,0,0.199,tanpa sumber statis,ID-SA,Sulawesi,False,False,False
+2026-07,Sumatera Barat,227,22,12,-10,0.941,tanpa sumber statis,ID-SB,Sumatera,False,False,False
+2026-07,Sumatera Selatan,833,8,7,-1,3.452,tanpa sumber statis,ID-SS,Sumatera,False,True,False
+2026-07,Sumatera Utara,221,24,21,-3,0.916,tanpa sumber statis,ID-SU,Sumatera,False,False,False
+2026-07,Yogyakarta,16,36,37,1,0.066,tanpa sumber statis,ID-YO,Jawa,False,False,False
+2026-08,Aceh,425,26,13,-13,0.307,tanpa sumber statis,ID-AC,Sumatera,False,False,False
+2026-08,Bali,17,37,37,0,0.012,tanpa sumber statis,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-08,Banten,182,35,30,-5,0.131,tanpa sumber statis,ID-BT,Jawa,False,False,False
+2026-08,Bengkulu,183,34,26,-8,0.132,tanpa sumber statis,ID-BE,Sumatera,False,False,False
+2026-08,Gorontalo,373,30,29,-1,0.269,tanpa sumber statis,ID-GO,Sulawesi,False,False,False
+2026-08,Jakarta Raya,12,38,38,0,0.009,tanpa sumber statis,ID-JK,Jawa,False,False,False
+2026-08,Jambi,1358,18,22,4,0.981,tanpa sumber statis,ID-JA,Sumatera,False,False,False
+2026-08,Jawa Barat,600,24,14,-10,0.434,tanpa sumber statis,ID-JB,Jawa,False,False,False
+2026-08,Jawa Tengah,708,23,12,-11,0.512,tanpa sumber statis,ID-JT,Jawa,False,False,False
+2026-08,Jawa Timur,2001,9,5,-4,1.446,tanpa sumber statis,ID-JI,Jawa,False,True,False
+2026-08,Kalimantan Barat,38698,1,2,1,27.960,tanpa sumber statis,ID-KB,Kalimantan,True,True,False
+2026-08,Kalimantan Selatan,6913,6,10,4,4.995,tanpa sumber statis,ID-KS,Kalimantan,False,True,False
+2026-08,Kalimantan Tengah,31128,2,3,1,22.490,tanpa sumber statis,ID-KT,Kalimantan,False,True,False
+2026-08,Kalimantan Timur,8145,4,6,2,5.885,tanpa sumber statis,ID-KI,Kalimantan,True,True,False
+2026-08,Kalimantan Utara,1529,16,33,17,1.105,tanpa sumber statis,ID-KU,Kalimantan,True,False,False
+2026-08,Kepulauan Bangka Belitung,1873,11,11,0,1.353,tanpa sumber statis,ID-BB,Sumatera,False,False,False
+2026-08,Kepulauan Riau,320,32,35,3,0.231,tanpa sumber statis,ID-KR,Sumatera,False,False,False
+2026-08,Lampung,1349,19,18,-1,0.975,tanpa sumber statis,ID-LA,Sumatera,False,False,False
+2026-08,Maluku,3550,8,7,-1,2.565,tanpa sumber statis,ID-MA,Maluku,False,True,False
+2026-08,Maluku Utara,942,21,25,4,0.681,tanpa sumber statis,ID-MU,Maluku,False,False,False
+2026-08,Nusa Tenggara Barat,1519,17,9,-8,1.097,tanpa sumber statis,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-08,Nusa Tenggara Timur,3615,7,4,-3,2.612,tanpa sumber statis,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-08,Papua,386,29,32,3,0.279,tanpa sumber statis,ID-PA,Papua,True,False,False
+2026-08,Papua Barat,1877,10,27,17,1.356,tanpa sumber statis,ID-PB,Papua,False,True,False
+2026-08,Papua Barat Daya,418,27,31,4,0.302,tanpa sumber statis,ID-PD,Papua,False,False,False
+2026-08,Papua Pegunungan,1208,20,17,-3,0.873,tanpa sumber statis,ID-PE,Papua,True,False,False
+2026-08,Papua Selatan,12723,3,1,-2,9.192,tanpa sumber statis,ID-PS,Papua,True,True,False
+2026-08,Papua Tengah,1693,13,16,3,1.223,tanpa sumber statis,ID-PT,Papua,False,False,False
+2026-08,Riau,1681,14,28,14,1.215,tanpa sumber statis,ID-RI,Sumatera,False,False,False
+2026-08,Sulawesi Barat,589,25,21,-4,0.426,tanpa sumber statis,ID-SR,Sulawesi,False,False,False
+2026-08,Sulawesi Selatan,1550,15,19,4,1.120,tanpa sumber statis,ID-SN,Sulawesi,False,False,False
+2026-08,Sulawesi Tengah,1699,12,15,3,1.228,tanpa sumber statis,ID-ST,Sulawesi,False,False,False
+2026-08,Sulawesi Tenggara,878,22,20,-2,0.634,tanpa sumber statis,ID-SG,Sulawesi,False,False,False
+2026-08,Sulawesi Utara,410,28,34,6,0.296,tanpa sumber statis,ID-SA,Sulawesi,False,False,False
+2026-08,Sumatera Barat,189,33,22,-11,0.137,tanpa sumber statis,ID-SB,Sumatera,False,False,False
+2026-08,Sumatera Selatan,7295,5,8,3,5.271,tanpa sumber statis,ID-SS,Sumatera,False,True,False
+2026-08,Sumatera Utara,342,31,24,-7,0.247,tanpa sumber statis,ID-SU,Sumatera,False,False,False
+2026-08,Yogyakarta,29,36,36,0,0.021,tanpa sumber statis,ID-YO,Jawa,False,False,False
+2026-09,Aceh,101,35,26,-9,0.049,tanpa sumber statis,ID-AC,Sumatera,False,False,False
+2026-09,Bali,53,36,37,1,0.026,tanpa sumber statis,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-09,Banten,225,31,35,4,0.108,tanpa sumber statis,ID-BT,Jawa,False,False,False
+2026-09,Bengkulu,180,33,34,1,0.087,tanpa sumber statis,ID-BE,Sumatera,False,False,False
+2026-09,Gorontalo,928,25,30,5,0.447,tanpa sumber statis,ID-GO,Sulawesi,False,False,False
+2026-09,Jakarta Raya,12,38,38,0,0.006,tanpa sumber statis,ID-JK,Jawa,False,False,False
+2026-09,Jambi,2936,14,18,4,1.413,tanpa sumber statis,ID-JA,Sumatera,False,False,False
+2026-09,Jawa Barat,824,26,24,-2,0.397,tanpa sumber statis,ID-JB,Jawa,False,False,False
+2026-09,Jawa Tengah,984,22,23,1,0.474,tanpa sumber statis,ID-JT,Jawa,False,False,False
+2026-09,Jawa Timur,3144,13,9,-4,1.513,tanpa sumber statis,ID-JI,Jawa,False,False,False
+2026-09,Kalimantan Barat,25514,2,1,-1,12.281,tanpa sumber statis,ID-KB,Kalimantan,True,True,False
+2026-09,Kalimantan Selatan,9284,6,6,0,4.469,tanpa sumber statis,ID-KS,Kalimantan,False,True,False
+2026-09,Kalimantan Tengah,66113,1,2,1,31.822,tanpa sumber statis,ID-KT,Kalimantan,False,True,False
+2026-09,Kalimantan Timur,11583,5,4,-1,5.575,tanpa sumber statis,ID-KI,Kalimantan,True,True,False
+2026-09,Kalimantan Utara,930,24,16,-8,0.448,tanpa sumber statis,ID-KU,Kalimantan,True,False,False
+2026-09,Kepulauan Bangka Belitung,2922,15,11,-4,1.406,tanpa sumber statis,ID-BB,Sumatera,False,False,False
+2026-09,Kepulauan Riau,286,29,32,3,0.138,tanpa sumber statis,ID-KR,Sumatera,False,False,False
+2026-09,Lampung,2017,18,19,1,0.971,tanpa sumber statis,ID-LA,Sumatera,False,False,False
+2026-09,Maluku,7941,7,8,1,3.822,tanpa sumber statis,ID-MA,Maluku,False,True,False
+2026-09,Maluku Utara,3397,11,21,10,1.635,tanpa sumber statis,ID-MU,Maluku,False,False,False
+2026-09,Nusa Tenggara Barat,2638,16,17,1,1.270,tanpa sumber statis,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-09,Nusa Tenggara Timur,4366,8,7,-1,2.101,tanpa sumber statis,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-09,Papua,190,32,29,-3,0.091,tanpa sumber statis,ID-PA,Papua,True,False,False
+2026-09,Papua Barat,4040,9,10,1,1.945,tanpa sumber statis,ID-PB,Papua,False,True,False
+2026-09,Papua Barat Daya,945,23,27,4,0.455,tanpa sumber statis,ID-PD,Papua,False,False,False
+2026-09,Papua Pegunungan,646,27,20,-7,0.311,tanpa sumber statis,ID-PE,Papua,True,False,False
+2026-09,Papua Selatan,22520,3,3,0,10.840,tanpa sumber statis,ID-PS,Papua,True,True,False
+2026-09,Papua Tengah,1289,20,13,-7,0.620,tanpa sumber statis,ID-PT,Papua,False,False,False
+2026-09,Riau,1132,21,14,-7,0.545,tanpa sumber statis,ID-RI,Sumatera,False,False,False
+2026-09,Sulawesi Barat,498,28,25,-3,0.240,tanpa sumber statis,ID-SR,Sulawesi,False,False,False
+2026-09,Sulawesi Selatan,3313,12,15,3,1.595,tanpa sumber statis,ID-SN,Sulawesi,False,False,False
+2026-09,Sulawesi Tengah,3630,10,12,2,1.747,tanpa sumber statis,ID-ST,Sulawesi,False,True,False
+2026-09,Sulawesi Tenggara,2328,17,22,5,1.121,tanpa sumber statis,ID-SG,Sulawesi,False,False,False
+2026-09,Sulawesi Utara,1689,19,28,9,0.813,tanpa sumber statis,ID-SA,Sulawesi,False,False,False
+2026-09,Sumatera Barat,226,30,33,3,0.109,tanpa sumber statis,ID-SB,Sumatera,False,False,False
+2026-09,Sumatera Selatan,18757,4,5,1,9.028,tanpa sumber statis,ID-SS,Sumatera,False,True,False
+2026-09,Sumatera Utara,135,34,31,-3,0.065,tanpa sumber statis,ID-SU,Sumatera,False,False,False
+2026-09,Yogyakarta,41,37,36,-1,0.020,tanpa sumber statis,ID-YO,Jawa,False,False,False
+2026-10,Aceh,21,35,35,0,0.010,tanpa sumber statis,ID-AC,Sumatera,False,False,False
+2026-10,Bali,31,33,36,3,0.014,tanpa sumber statis,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-10,Banten,139,30,31,1,0.063,tanpa sumber statis,ID-BT,Jawa,False,False,False
+2026-10,Bengkulu,124,32,33,1,0.056,tanpa sumber statis,ID-BE,Sumatera,False,False,False
+2026-10,Gorontalo,1224,21,25,4,0.555,tanpa sumber statis,ID-GO,Sulawesi,False,False,False
+2026-10,Jakarta Raya,10,38,38,0,0.005,tanpa sumber statis,ID-JK,Jawa,False,False,False
+2026-10,Jambi,3356,15,14,-1,1.521,tanpa sumber statis,ID-JA,Sumatera,False,False,False
+2026-10,Jawa Barat,553,25,26,1,0.251,tanpa sumber statis,ID-JB,Jawa,False,False,False
+2026-10,Jawa Tengah,610,24,22,-2,0.276,tanpa sumber statis,ID-JT,Jawa,False,False,False
+2026-10,Jawa Timur,3547,14,13,-1,1.607,tanpa sumber statis,ID-JI,Jawa,False,False,False
+2026-10,Kalimantan Barat,10014,4,2,-2,4.537,tanpa sumber statis,ID-KB,Kalimantan,True,True,False
+2026-10,Kalimantan Selatan,9399,6,6,0,4.259,tanpa sumber statis,ID-KS,Kalimantan,False,True,False
+2026-10,Kalimantan Tengah,73592,1,1,0,33.344,tanpa sumber statis,ID-KT,Kalimantan,False,True,False
+2026-10,Kalimantan Timur,9627,5,5,0,4.362,tanpa sumber statis,ID-KI,Kalimantan,True,True,False
+2026-10,Kalimantan Utara,231,28,24,-4,0.105,tanpa sumber statis,ID-KU,Kalimantan,True,False,False
+2026-10,Kepulauan Bangka Belitung,2793,16,15,-1,1.266,tanpa sumber statis,ID-BB,Sumatera,False,False,False
+2026-10,Kepulauan Riau,142,29,29,0,0.064,tanpa sumber statis,ID-KR,Sumatera,False,False,False
+2026-10,Lampung,2509,18,18,0,1.137,tanpa sumber statis,ID-LA,Sumatera,False,False,False
+2026-10,Maluku,6505,8,7,-1,2.947,tanpa sumber statis,ID-MA,Maluku,False,True,False
+2026-10,Maluku Utara,4106,12,11,-1,1.860,tanpa sumber statis,ID-MU,Maluku,False,False,False
+2026-10,Nusa Tenggara Barat,2649,17,16,-1,1.200,tanpa sumber statis,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-10,Nusa Tenggara Timur,5232,9,8,-1,2.371,tanpa sumber statis,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-10,Papua,132,31,32,1,0.060,tanpa sumber statis,ID-PA,Papua,True,False,False
+2026-10,Papua Barat,7546,7,9,2,3.419,tanpa sumber statis,ID-PB,Papua,False,True,False
+2026-10,Papua Barat Daya,1278,20,23,3,0.579,tanpa sumber statis,ID-PD,Papua,False,False,False
+2026-10,Papua Pegunungan,985,22,27,5,0.446,tanpa sumber statis,ID-PE,Papua,True,False,False
+2026-10,Papua Selatan,33250,2,3,1,15.065,tanpa sumber statis,ID-PS,Papua,True,True,False
+2026-10,Papua Tengah,1329,19,20,1,0.602,tanpa sumber statis,ID-PT,Papua,False,False,False
+2026-10,Riau,235,27,21,-6,0.106,tanpa sumber statis,ID-RI,Sumatera,False,False,False
+2026-10,Sulawesi Barat,428,26,28,2,0.194,tanpa sumber statis,ID-SR,Sulawesi,False,False,False
+2026-10,Sulawesi Selatan,4010,13,12,-1,1.817,tanpa sumber statis,ID-SN,Sulawesi,False,False,False
+2026-10,Sulawesi Tengah,5209,10,10,0,2.360,tanpa sumber statis,ID-ST,Sulawesi,False,True,False
+2026-10,Sulawesi Tenggara,4422,11,17,6,2.004,tanpa sumber statis,ID-SG,Sulawesi,False,False,False
+2026-10,Sulawesi Utara,895,23,19,-4,0.406,tanpa sumber statis,ID-SA,Sulawesi,False,False,False
+2026-10,Sumatera Barat,28,34,30,-4,0.013,tanpa sumber statis,ID-SB,Sumatera,False,False,False
+2026-10,Sumatera Selatan,24509,3,4,1,11.105,tanpa sumber statis,ID-SS,Sumatera,False,True,False
+2026-10,Sumatera Utara,15,37,34,-3,0.007,tanpa sumber statis,ID-SU,Sumatera,False,False,False
+2026-10,Yogyakarta,18,36,37,1,0.008,tanpa sumber statis,ID-YO,Jawa,False,False,False
+2026-11,Aceh,33,29,35,6,0.110,tanpa sumber statis,ID-AC,Sumatera,False,False,False
+2026-11,Bali,8,35,33,-2,0.027,tanpa sumber statis,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-11,Banten,63,26,30,4,0.211,tanpa sumber statis,ID-BT,Jawa,False,False,False
+2026-11,Bengkulu,18,32,32,0,0.060,tanpa sumber statis,ID-BE,Sumatera,False,False,False
+2026-11,Gorontalo,266,16,21,5,0.889,tanpa sumber statis,ID-GO,Sulawesi,False,False,False
+2026-11,Jakarta Raya,2,38,38,0,0.007,tanpa sumber statis,ID-JK,Jawa,False,False,False
+2026-11,Jambi,413,13,15,2,1.380,tanpa sumber statis,ID-JA,Sumatera,False,False,False
+2026-11,Jawa Barat,98,23,25,2,0.328,tanpa sumber statis,ID-JB,Jawa,False,False,False
+2026-11,Jawa Tengah,84,24,24,0,0.281,tanpa sumber statis,ID-JT,Jawa,False,False,False
+2026-11,Jawa Timur,245,17,14,-3,0.819,tanpa sumber statis,ID-JI,Jawa,False,False,False
+2026-11,Kalimantan Barat,233,18,4,-14,0.779,tanpa sumber statis,ID-KB,Kalimantan,True,False,False
+2026-11,Kalimantan Selatan,540,12,6,-6,1.805,tanpa sumber statis,ID-KS,Kalimantan,False,False,False
+2026-11,Kalimantan Tengah,3540,2,1,-1,11.831,tanpa sumber statis,ID-KT,Kalimantan,False,True,False
+2026-11,Kalimantan Timur,3005,3,5,2,10.043,tanpa sumber statis,ID-KI,Kalimantan,True,True,False
+2026-11,Kalimantan Utara,114,22,28,6,0.381,tanpa sumber statis,ID-KU,Kalimantan,True,False,False
+2026-11,Kepulauan Bangka Belitung,308,14,16,2,1.029,tanpa sumber statis,ID-BB,Sumatera,False,False,False
+2026-11,Kepulauan Riau,9,34,29,-5,0.030,tanpa sumber statis,ID-KR,Sumatera,False,False,False
+2026-11,Lampung,291,15,18,3,0.973,tanpa sumber statis,ID-LA,Sumatera,False,False,False
+2026-11,Maluku,1712,5,8,3,5.722,tanpa sumber statis,ID-MA,Maluku,False,True,False
+2026-11,Maluku Utara,661,10,12,2,2.209,tanpa sumber statis,ID-MU,Maluku,False,True,False
+2026-11,Nusa Tenggara Barat,621,11,17,6,2.075,tanpa sumber statis,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-11,Nusa Tenggara Timur,1537,6,9,3,5.137,tanpa sumber statis,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-11,Papua,63,26,31,5,0.211,tanpa sumber statis,ID-PA,Papua,True,False,False
+2026-11,Papua Barat,149,19,7,-12,0.498,tanpa sumber statis,ID-PB,Papua,False,False,False
+2026-11,Papua Barat Daya,133,20,20,0,0.444,tanpa sumber statis,ID-PD,Papua,False,False,False
+2026-11,Papua Pegunungan,77,25,22,-3,0.257,tanpa sumber statis,ID-PE,Papua,True,False,False
+2026-11,Papua Selatan,9475,1,2,1,31.666,tanpa sumber statis,ID-PS,Papua,True,True,False
+2026-11,Papua Tengah,25,30,19,-11,0.084,tanpa sumber statis,ID-PT,Papua,False,False,False
+2026-11,Riau,23,31,27,-4,0.077,tanpa sumber statis,ID-RI,Sumatera,False,False,False
+2026-11,Sulawesi Barat,52,28,26,-2,0.174,tanpa sumber statis,ID-SR,Sulawesi,False,False,False
+2026-11,Sulawesi Selatan,922,8,13,5,3.081,tanpa sumber statis,ID-SN,Sulawesi,False,True,False
+2026-11,Sulawesi Tengah,1452,7,10,3,4.853,tanpa sumber statis,ID-ST,Sulawesi,False,True,False
+2026-11,Sulawesi Tenggara,2684,4,11,7,8.970,tanpa sumber statis,ID-SG,Sulawesi,False,True,False
+2026-11,Sulawesi Utara,127,21,23,2,0.424,tanpa sumber statis,ID-SA,Sulawesi,False,False,False
+2026-11,Sumatera Barat,6,36,34,-2,0.020,tanpa sumber statis,ID-SB,Sumatera,False,False,False
+2026-11,Sumatera Selatan,918,9,3,-6,3.068,tanpa sumber statis,ID-SS,Sumatera,False,True,False
+2026-11,Sumatera Utara,11,33,37,4,0.037,tanpa sumber statis,ID-SU,Sumatera,False,False,False
+2026-11,Yogyakarta,4,37,36,-1,0.013,tanpa sumber statis,ID-YO,Jawa,False,False,False
+2026-12,Aceh,7,25,29,4,0.329,tanpa sumber statis,ID-AC,Sumatera,False,False,True
+2026-12,Bali,0,36,35,-1,0.000,tanpa sumber statis,ID-BA,Bali & Nusa Tenggara,False,False,True
+2026-12,Banten,2,32,26,-6,0.094,tanpa sumber statis,ID-BT,Jawa,False,False,True
+2026-12,Bengkulu,4,29,32,3,0.188,tanpa sumber statis,ID-BE,Sumatera,False,False,True
+2026-12,Gorontalo,11,23,16,-7,0.517,tanpa sumber statis,ID-GO,Sulawesi,False,False,True
+2026-12,Jakarta Raya,0,36,38,2,0.000,tanpa sumber statis,ID-JK,Jawa,False,False,True
+2026-12,Jambi,5,27,13,-14,0.235,tanpa sumber statis,ID-JA,Sumatera,False,False,True
+2026-12,Jawa Barat,19,19,23,4,0.893,tanpa sumber statis,ID-JB,Jawa,False,False,True
+2026-12,Jawa Tengah,13,22,24,2,0.611,tanpa sumber statis,ID-JT,Jawa,False,False,True
+2026-12,Jawa Timur,23,15,17,2,1.081,tanpa sumber statis,ID-JI,Jawa,False,False,True
+2026-12,Kalimantan Barat,18,20,18,-2,0.846,tanpa sumber statis,ID-KB,Kalimantan,True,False,True
+2026-12,Kalimantan Selatan,21,18,12,-6,0.987,tanpa sumber statis,ID-KS,Kalimantan,False,False,True
+2026-12,Kalimantan Tengah,38,12,2,-10,1.786,tanpa sumber statis,ID-KT,Kalimantan,False,False,True
+2026-12,Kalimantan Timur,281,2,3,1,13.205,tanpa sumber statis,ID-KI,Kalimantan,True,True,True
+2026-12,Kalimantan Utara,23,15,22,7,1.081,tanpa sumber statis,ID-KU,Kalimantan,True,False,True
+2026-12,Kepulauan Bangka Belitung,42,8,14,6,1.974,tanpa sumber statis,ID-BB,Sumatera,False,True,True
+2026-12,Kepulauan Riau,0,36,34,-2,0.000,tanpa sumber statis,ID-KR,Sumatera,False,False,True
+2026-12,Lampung,14,21,15,-6,0.658,tanpa sumber statis,ID-LA,Sumatera,False,False,True
+2026-12,Maluku,59,6,5,-1,2.773,tanpa sumber statis,ID-MA,Maluku,False,True,True
+2026-12,Maluku Utara,41,9,10,1,1.927,tanpa sumber statis,ID-MU,Maluku,False,True,True
+2026-12,Nusa Tenggara Barat,28,14,11,-3,1.316,tanpa sumber statis,ID-NB,Bali & Nusa Tenggara,False,False,True
+2026-12,Nusa Tenggara Timur,35,13,6,-7,1.645,tanpa sumber statis,ID-NT,Bali & Nusa Tenggara,True,False,True
+2026-12,Papua,8,24,26,2,0.376,tanpa sumber statis,ID-PA,Papua,True,False,True
+2026-12,Papua Barat,23,15,19,4,1.081,tanpa sumber statis,ID-PB,Papua,False,False,True
+2026-12,Papua Barat Daya,40,11,20,9,1.880,tanpa sumber statis,ID-PD,Papua,False,False,True
+2026-12,Papua Pegunungan,1,33,25,-8,0.047,tanpa sumber statis,ID-PE,Papua,True,False,True
+2026-12,Papua Selatan,971,1,1,0,45.630,tanpa sumber statis,ID-PS,Papua,True,True,True
+2026-12,Papua Tengah,3,30,30,0,0.141,tanpa sumber statis,ID-PT,Papua,False,False,True
+2026-12,Riau,3,30,31,1,0.141,tanpa sumber statis,ID-RI,Sumatera,False,False,True
+2026-12,Sulawesi Barat,41,9,28,19,1.927,tanpa sumber statis,ID-SR,Sulawesi,False,True,True
+2026-12,Sulawesi Selatan,45,7,8,1,2.115,tanpa sumber statis,ID-SN,Sulawesi,False,True,True
+2026-12,Sulawesi Tengah,82,5,7,2,3.853,tanpa sumber statis,ID-ST,Sulawesi,False,True,True
+2026-12,Sulawesi Tenggara,107,3,4,1,5.028,tanpa sumber statis,ID-SG,Sulawesi,False,True,True
+2026-12,Sulawesi Utara,7,25,21,-4,0.329,tanpa sumber statis,ID-SA,Sulawesi,False,False,True
+2026-12,Sumatera Barat,1,33,36,3,0.047,tanpa sumber statis,ID-SB,Sumatera,False,False,True
+2026-12,Sumatera Selatan,106,4,9,5,4.981,tanpa sumber statis,ID-SS,Sumatera,False,True,True
+2026-12,Sumatera Utara,5,27,33,6,0.235,tanpa sumber statis,ID-SU,Sumatera,False,False,True
+2026-12,Yogyakarta,1,33,37,4,0.047,tanpa sumber statis,ID-YO,Jawa,False,False,True
+2026-06,Aceh,149,21,,,1.770,semua deteksi,ID-AC,Sumatera,False,False,False
+2026-06,Bali,4,37,,,0.048,semua deteksi,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-06,Banten,106,23,,,1.259,semua deteksi,ID-BT,Jawa,False,False,False
+2026-06,Bengkulu,102,24,,,1.211,semua deteksi,ID-BE,Sumatera,False,False,False
+2026-06,Gorontalo,36,32,,,0.428,semua deteksi,ID-GO,Sulawesi,False,False,False
+2026-06,Jakarta Raya,0,38,,,0.000,semua deteksi,ID-JK,Jawa,False,False,False
+2026-06,Jambi,176,17,,,2.090,semua deteksi,ID-JA,Sumatera,False,False,False
+2026-06,Jawa Barat,126,22,,,1.496,semua deteksi,ID-JB,Jawa,False,False,False
+2026-06,Jawa Tengah,198,14,,,2.352,semua deteksi,ID-JT,Jawa,False,False,False
+2026-06,Jawa Timur,604,4,,,7.173,semua deteksi,ID-JI,Jawa,False,True,False
+2026-06,Kalimantan Barat,384,8,,,4.561,semua deteksi,ID-KB,Kalimantan,True,True,False
+2026-06,Kalimantan Selatan,286,10,,,3.397,semua deteksi,ID-KS,Kalimantan,False,True,False
+2026-06,Kalimantan Tengah,170,18,,,2.019,semua deteksi,ID-KT,Kalimantan,False,False,False
+2026-06,Kalimantan Timur,726,2,,,8.622,semua deteksi,ID-KI,Kalimantan,True,True,False
+2026-06,Kalimantan Utara,76,26,,,0.903,semua deteksi,ID-KU,Kalimantan,True,False,False
+2026-06,Kepulauan Bangka Belitung,177,16,,,2.102,semua deteksi,ID-BB,Sumatera,False,False,False
+2026-06,Kepulauan Riau,6,36,,,0.071,semua deteksi,ID-KR,Sumatera,False,False,False
+2026-06,Lampung,74,27,,,0.879,semua deteksi,ID-LA,Sumatera,False,False,False
+2026-06,Maluku,248,12,,,2.945,semua deteksi,ID-MA,Maluku,False,False,False
+2026-06,Maluku Utara,406,6,,,4.822,semua deteksi,ID-MU,Maluku,False,True,False
+2026-06,Nusa Tenggara Barat,367,9,,,4.359,semua deteksi,ID-NB,Bali & Nusa Tenggara,False,True,False
+2026-06,Nusa Tenggara Timur,636,3,,,7.553,semua deteksi,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-06,Papua,73,28,,,0.867,semua deteksi,ID-PA,Papua,True,False,False
+2026-06,Papua Barat,59,29,,,0.701,semua deteksi,ID-PB,Papua,False,False,False
+2026-06,Papua Barat Daya,22,34,,,0.261,semua deteksi,ID-PD,Papua,False,False,False
+2026-06,Papua Pegunungan,160,19,,,1.900,semua deteksi,ID-PE,Papua,True,False,False
+2026-06,Papua Selatan,1088,1,,,12.922,semua deteksi,ID-PS,Papua,True,True,False
+2026-06,Papua Tengah,54,31,,,0.641,semua deteksi,ID-PT,Papua,False,False,False
+2026-06,Riau,184,15,,,2.185,semua deteksi,ID-RI,Sumatera,False,False,False
+2026-06,Sulawesi Barat,59,29,,,0.701,semua deteksi,ID-SR,Sulawesi,False,False,False
+2026-06,Sulawesi Selatan,265,11,,,3.147,semua deteksi,ID-SN,Sulawesi,False,False,False
+2026-06,Sulawesi Tengah,387,7,,,4.596,semua deteksi,ID-ST,Sulawesi,False,True,False
+2026-06,Sulawesi Tenggara,222,13,,,2.637,semua deteksi,ID-SG,Sulawesi,False,False,False
+2026-06,Sulawesi Utara,31,33,,,0.368,semua deteksi,ID-SA,Sulawesi,False,False,False
+2026-06,Sumatera Barat,151,20,,,1.793,semua deteksi,ID-SB,Sumatera,False,False,False
+2026-06,Sumatera Selatan,505,5,,,5.998,semua deteksi,ID-SS,Sumatera,False,True,False
+2026-06,Sumatera Utara,87,25,,,1.033,semua deteksi,ID-SU,Sumatera,False,False,False
+2026-06,Yogyakarta,16,35,,,0.190,semua deteksi,ID-YO,Jawa,False,False,False
+2026-07,Aceh,542,14,21,7,2.016,semua deteksi,ID-AC,Sumatera,False,False,False
+2026-07,Bali,8,37,37,0,0.030,semua deteksi,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-07,Banten,206,26,23,-3,0.766,semua deteksi,ID-BT,Jawa,False,False,False
+2026-07,Bengkulu,174,29,24,-5,0.647,semua deteksi,ID-BE,Sumatera,False,False,False
+2026-07,Gorontalo,119,31,32,1,0.443,semua deteksi,ID-GO,Sulawesi,False,False,False
+2026-07,Jakarta Raya,3,38,38,0,0.011,semua deteksi,ID-JK,Jawa,False,False,False
+2026-07,Jambi,294,22,17,-5,1.093,semua deteksi,ID-JA,Sumatera,False,False,False
+2026-07,Jawa Barat,497,15,22,7,1.848,semua deteksi,ID-JB,Jawa,False,False,False
+2026-07,Jawa Tengah,664,12,14,2,2.470,semua deteksi,ID-JT,Jawa,False,False,False
+2026-07,Jawa Timur,1588,3,4,1,5.906,semua deteksi,ID-JI,Jawa,False,True,False
+2026-07,Kalimantan Barat,4349,2,8,6,16.175,semua deteksi,ID-KB,Kalimantan,True,True,False
+2026-07,Kalimantan Selatan,1228,7,10,3,4.567,semua deteksi,ID-KS,Kalimantan,False,True,False
+2026-07,Kalimantan Tengah,1535,5,18,13,5.709,semua deteksi,ID-KT,Kalimantan,False,True,False
+2026-07,Kalimantan Timur,1295,6,2,-4,4.816,semua deteksi,ID-KI,Kalimantan,True,True,False
+2026-07,Kalimantan Utara,57,34,26,-8,0.212,semua deteksi,ID-KU,Kalimantan,True,False,False
+2026-07,Kepulauan Bangka Belitung,592,13,16,3,2.202,semua deteksi,ID-BB,Sumatera,False,False,False
+2026-07,Kepulauan Riau,29,36,36,0,0.108,semua deteksi,ID-KR,Sumatera,False,False,False
+2026-07,Lampung,314,21,27,6,1.168,semua deteksi,ID-LA,Sumatera,False,False,False
+2026-07,Maluku,909,9,12,3,3.381,semua deteksi,ID-MA,Maluku,False,True,False
+2026-07,Maluku Utara,690,11,6,-5,2.566,semua deteksi,ID-MU,Maluku,False,False,False
+2026-07,Nusa Tenggara Barat,816,10,9,-1,3.035,semua deteksi,ID-NB,Bali & Nusa Tenggara,False,True,False
+2026-07,Nusa Tenggara Timur,1547,4,3,-1,5.754,semua deteksi,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-07,Papua,131,30,28,-2,0.487,semua deteksi,ID-PA,Papua,True,False,False
+2026-07,Papua Barat,189,28,29,1,0.703,semua deteksi,ID-PB,Papua,False,False,False
+2026-07,Papua Barat Daya,91,32,34,2,0.338,semua deteksi,ID-PD,Papua,False,False,False
+2026-07,Papua Pegunungan,338,20,19,-1,1.257,semua deteksi,ID-PE,Papua,True,False,False
+2026-07,Papua Selatan,4960,1,1,0,18.448,semua deteksi,ID-PS,Papua,True,True,False
+2026-07,Papua Tengah,342,19,31,12,1.272,semua deteksi,ID-PT,Papua,False,False,False
+2026-07,Riau,194,27,15,-12,0.722,semua deteksi,ID-RI,Sumatera,False,False,False
+2026-07,Sulawesi Barat,267,23,29,6,0.993,semua deteksi,ID-SR,Sulawesi,False,False,False
+2026-07,Sulawesi Selatan,453,17,11,-6,1.685,semua deteksi,ID-SN,Sulawesi,False,False,False
+2026-07,Sulawesi Tengah,482,16,7,-9,1.793,semua deteksi,ID-ST,Sulawesi,False,False,False
+2026-07,Sulawesi Tenggara,387,18,13,-5,1.439,semua deteksi,ID-SG,Sulawesi,False,False,False
+2026-07,Sulawesi Utara,63,33,33,0,0.234,semua deteksi,ID-SA,Sulawesi,False,False,False
+2026-07,Sumatera Barat,227,24,20,-4,0.844,semua deteksi,ID-SB,Sumatera,False,False,False
+2026-07,Sumatera Selatan,1051,8,5,-3,3.909,semua deteksi,ID-SS,Sumatera,False,True,False
+2026-07,Sumatera Utara,221,25,25,0,0.822,semua deteksi,ID-SU,Sumatera,False,False,False
+2026-07,Yogyakarta,35,35,35,0,0.130,semua deteksi,ID-YO,Jawa,False,False,False
+2026-08,Aceh,438,28,14,-14,0.305,semua deteksi,ID-AC,Sumatera,False,False,False
+2026-08,Bali,17,37,37,0,0.012,semua deteksi,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-08,Banten,269,33,26,-7,0.187,semua deteksi,ID-BT,Jawa,False,False,False
+2026-08,Bengkulu,183,35,29,-6,0.128,semua deteksi,ID-BE,Sumatera,False,False,False
+2026-08,Gorontalo,376,30,31,1,0.262,semua deteksi,ID-GO,Sulawesi,False,False,False
+2026-08,Jakarta Raya,12,38,38,0,0.008,semua deteksi,ID-JK,Jawa,False,False,False
+2026-08,Jambi,1459,19,22,3,1.017,semua deteksi,ID-JA,Sumatera,False,False,False
+2026-08,Jawa Barat,684,24,15,-9,0.477,semua deteksi,ID-JB,Jawa,False,False,False
+2026-08,Jawa Tengah,809,23,12,-11,0.564,semua deteksi,ID-JT,Jawa,False,False,False
+2026-08,Jawa Timur,2271,9,3,-6,1.583,semua deteksi,ID-JI,Jawa,False,True,False
+2026-08,Kalimantan Barat,38716,1,2,1,26.979,semua deteksi,ID-KB,Kalimantan,True,True,False
+2026-08,Kalimantan Selatan,7914,5,7,2,5.515,semua deteksi,ID-KS,Kalimantan,False,True,False
+2026-08,Kalimantan Tengah,31295,2,5,3,21.807,semua deteksi,ID-KT,Kalimantan,False,True,False
+2026-08,Kalimantan Timur,8766,4,6,2,6.108,semua deteksi,ID-KI,Kalimantan,True,True,False
+2026-08,Kalimantan Utara,1532,18,34,16,1.068,semua deteksi,ID-KU,Kalimantan,True,False,False
+2026-08,Kepulauan Bangka Belitung,1884,12,13,1,1.313,semua deteksi,ID-BB,Sumatera,False,False,False
+2026-08,Kepulauan Riau,326,32,36,4,0.227,semua deteksi,ID-KR,Sumatera,False,False,False
+2026-08,Lampung,1398,20,21,1,0.974,semua deteksi,ID-LA,Sumatera,False,False,False
+2026-08,Maluku,3558,8,9,1,2.479,semua deteksi,ID-MA,Maluku,False,True,False
+2026-08,Maluku Utara,1636,16,11,-5,1.140,semua deteksi,ID-MU,Maluku,False,False,False
+2026-08,Nusa Tenggara Barat,1548,17,10,-7,1.079,semua deteksi,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-08,Nusa Tenggara Timur,3855,7,4,-3,2.686,semua deteksi,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-08,Papua,450,27,30,3,0.314,semua deteksi,ID-PA,Papua,True,False,False
+2026-08,Papua Barat,1897,11,28,17,1.322,semua deteksi,ID-PB,Papua,False,False,False
+2026-08,Papua Barat Daya,423,29,32,3,0.295,semua deteksi,ID-PD,Papua,False,False,False
+2026-08,Papua Pegunungan,1208,22,20,-2,0.842,semua deteksi,ID-PE,Papua,True,False,False
+2026-08,Papua Selatan,12754,3,1,-2,8.887,semua deteksi,ID-PS,Papua,True,True,False
+2026-08,Papua Tengah,1703,15,19,4,1.187,semua deteksi,ID-PT,Papua,False,False,False
+2026-08,Riau,1748,14,27,13,1.218,semua deteksi,ID-RI,Sumatera,False,False,False
+2026-08,Sulawesi Barat,589,25,23,-2,0.410,semua deteksi,ID-SR,Sulawesi,False,False,False
+2026-08,Sulawesi Selatan,1878,13,17,4,1.309,semua deteksi,ID-SN,Sulawesi,False,False,False
+2026-08,Sulawesi Tengah,2007,10,16,6,1.399,semua deteksi,ID-ST,Sulawesi,False,True,False
+2026-08,Sulawesi Tenggara,1209,21,18,-3,0.842,semua deteksi,ID-SG,Sulawesi,False,False,False
+2026-08,Sulawesi Utara,471,26,33,7,0.328,semua deteksi,ID-SA,Sulawesi,False,False,False
+2026-08,Sumatera Barat,189,34,24,-10,0.132,semua deteksi,ID-SB,Sumatera,False,False,False
+2026-08,Sumatera Selatan,7647,6,8,2,5.329,semua deteksi,ID-SS,Sumatera,False,True,False
+2026-08,Sumatera Utara,348,31,25,-6,0.242,semua deteksi,ID-SU,Sumatera,False,False,False
+2026-08,Yogyakarta,39,36,35,-1,0.027,semua deteksi,ID-YO,Jawa,False,False,False
+2026-09,Aceh,102,35,28,-7,0.048,semua deteksi,ID-AC,Sumatera,False,False,False
+2026-09,Bali,53,36,37,1,0.025,semua deteksi,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-09,Banten,274,30,33,3,0.130,semua deteksi,ID-BT,Jawa,False,False,False
+2026-09,Bengkulu,180,33,35,2,0.085,semua deteksi,ID-BE,Sumatera,False,False,False
+2026-09,Gorontalo,928,25,30,5,0.439,semua deteksi,ID-GO,Sulawesi,False,False,False
+2026-09,Jakarta Raya,12,38,38,0,0.006,semua deteksi,ID-JK,Jawa,False,False,False
+2026-09,Jambi,2988,14,19,5,1.413,semua deteksi,ID-JA,Sumatera,False,False,False
+2026-09,Jawa Barat,876,26,24,-2,0.414,semua deteksi,ID-JB,Jawa,False,False,False
+2026-09,Jawa Tengah,1035,22,23,1,0.489,semua deteksi,ID-JT,Jawa,False,False,False
+2026-09,Jawa Timur,3370,13,9,-4,1.593,semua deteksi,ID-JI,Jawa,False,False,False
+2026-09,Kalimantan Barat,25515,2,1,-1,12.063,semua deteksi,ID-KB,Kalimantan,True,True,False
+2026-09,Kalimantan Selatan,9855,6,5,-1,4.659,semua deteksi,ID-KS,Kalimantan,False,True,False
+2026-09,Kalimantan Tengah,66362,1,2,1,31.375,semua deteksi,ID-KT,Kalimantan,False,True,False
+2026-09,Kalimantan Timur,12020,5,4,-1,5.683,semua deteksi,ID-KI,Kalimantan,True,True,False
+2026-09,Kalimantan Utara,930,24,18,-6,0.440,semua deteksi,ID-KU,Kalimantan,True,False,False
+2026-09,Kepulauan Bangka Belitung,2922,15,12,-3,1.381,semua deteksi,ID-BB,Sumatera,False,False,False
+2026-09,Kepulauan Riau,286,29,32,3,0.135,semua deteksi,ID-KR,Sumatera,False,False,False
+2026-09,Lampung,2141,18,20,2,1.012,semua deteksi,ID-LA,Sumatera,False,False,False
+2026-09,Maluku,7941,7,8,1,3.754,semua deteksi,ID-MA,Maluku,False,True,False
+2026-09,Maluku Utara,3987,10,16,6,1.885,semua deteksi,ID-MU,Maluku,False,True,False
+2026-09,Nusa Tenggara Barat,2657,16,17,1,1.256,semua deteksi,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-09,Nusa Tenggara Timur,4508,8,7,-1,2.131,semua deteksi,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-09,Papua,226,31,27,-4,0.107,semua deteksi,ID-PA,Papua,True,False,False
+2026-09,Papua Barat,4040,9,11,2,1.910,semua deteksi,ID-PB,Papua,False,True,False
+2026-09,Papua Barat Daya,945,23,29,6,0.447,semua deteksi,ID-PD,Papua,False,False,False
+2026-09,Papua Pegunungan,646,27,22,-5,0.305,semua deteksi,ID-PE,Papua,True,False,False
+2026-09,Papua Selatan,22520,3,3,0,10.647,semua deteksi,ID-PS,Papua,True,True,False
+2026-09,Papua Tengah,1289,20,15,-5,0.609,semua deteksi,ID-PT,Papua,False,False,False
+2026-09,Riau,1161,21,14,-7,0.549,semua deteksi,ID-RI,Sumatera,False,False,False
+2026-09,Sulawesi Barat,498,28,25,-3,0.235,semua deteksi,ID-SR,Sulawesi,False,False,False
+2026-09,Sulawesi Selatan,3526,12,13,1,1.667,semua deteksi,ID-SN,Sulawesi,False,False,False
+2026-09,Sulawesi Tengah,3899,11,10,-1,1.843,semua deteksi,ID-ST,Sulawesi,False,False,False
+2026-09,Sulawesi Tenggara,2649,17,21,4,1.252,semua deteksi,ID-SG,Sulawesi,False,False,False
+2026-09,Sulawesi Utara,1772,19,26,7,0.838,semua deteksi,ID-SA,Sulawesi,False,False,False
+2026-09,Sumatera Barat,226,31,34,3,0.107,semua deteksi,ID-SB,Sumatera,False,False,False
+2026-09,Sumatera Selatan,18996,4,6,2,8.981,semua deteksi,ID-SS,Sumatera,False,True,False
+2026-09,Sumatera Utara,135,34,31,-3,0.064,semua deteksi,ID-SU,Sumatera,False,False,False
+2026-09,Yogyakarta,44,37,36,-1,0.021,semua deteksi,ID-YO,Jawa,False,False,False
+2026-10,Aceh,21,35,35,0,0.009,semua deteksi,ID-AC,Sumatera,False,False,False
+2026-10,Bali,31,33,36,3,0.014,semua deteksi,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-10,Banten,196,29,30,1,0.088,semua deteksi,ID-BT,Jawa,False,False,False
+2026-10,Bengkulu,124,32,33,1,0.055,semua deteksi,ID-BE,Sumatera,False,False,False
+2026-10,Gorontalo,1224,21,25,4,0.547,semua deteksi,ID-GO,Sulawesi,False,False,False
+2026-10,Jakarta Raya,10,38,38,0,0.004,semua deteksi,ID-JK,Jawa,False,False,False
+2026-10,Jambi,3391,15,14,-1,1.514,semua deteksi,ID-JA,Sumatera,False,False,False
+2026-10,Jawa Barat,606,25,26,1,0.271,semua deteksi,ID-JB,Jawa,False,False,False
+2026-10,Jawa Tengah,657,24,22,-2,0.293,semua deteksi,ID-JT,Jawa,False,False,False
+2026-10,Jawa Timur,3720,14,13,-1,1.661,semua deteksi,ID-JI,Jawa,False,False,False
+2026-10,Kalimantan Barat,10014,5,2,-3,4.472,semua deteksi,ID-KB,Kalimantan,True,True,False
+2026-10,Kalimantan Selatan,9919,6,6,0,4.429,semua deteksi,ID-KS,Kalimantan,False,True,False
+2026-10,Kalimantan Tengah,73657,1,1,0,32.891,semua deteksi,ID-KT,Kalimantan,False,True,False
+2026-10,Kalimantan Timur,10110,4,5,1,4.515,semua deteksi,ID-KI,Kalimantan,True,True,False
+2026-10,Kalimantan Utara,231,28,24,-4,0.103,semua deteksi,ID-KU,Kalimantan,True,False,False
+2026-10,Kepulauan Bangka Belitung,2793,16,15,-1,1.247,semua deteksi,ID-BB,Sumatera,False,False,False
+2026-10,Kepulauan Riau,142,31,29,-2,0.063,semua deteksi,ID-KR,Sumatera,False,False,False
+2026-10,Lampung,2583,18,18,0,1.153,semua deteksi,ID-LA,Sumatera,False,False,False
+2026-10,Maluku,6505,8,7,-1,2.905,semua deteksi,ID-MA,Maluku,False,True,False
+2026-10,Maluku Utara,4636,12,10,-2,2.070,semua deteksi,ID-MU,Maluku,False,False,False
+2026-10,Nusa Tenggara Barat,2662,17,16,-1,1.189,semua deteksi,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-10,Nusa Tenggara Timur,5338,10,8,-2,2.384,semua deteksi,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-10,Papua,176,30,31,1,0.079,semua deteksi,ID-PA,Papua,True,False,False
+2026-10,Papua Barat,7546,7,9,2,3.370,semua deteksi,ID-PB,Papua,False,True,False
+2026-10,Papua Barat Daya,1278,20,23,3,0.571,semua deteksi,ID-PD,Papua,False,False,False
+2026-10,Papua Pegunungan,985,22,27,5,0.440,semua deteksi,ID-PE,Papua,True,False,False
+2026-10,Papua Selatan,33250,2,3,1,14.848,semua deteksi,ID-PS,Papua,True,True,False
+2026-10,Papua Tengah,1329,19,20,1,0.593,semua deteksi,ID-PT,Papua,False,False,False
+2026-10,Riau,252,27,21,-6,0.113,semua deteksi,ID-RI,Sumatera,False,False,False
+2026-10,Sulawesi Barat,428,26,28,2,0.191,semua deteksi,ID-SR,Sulawesi,False,False,False
+2026-10,Sulawesi Selatan,4278,13,12,-1,1.910,semua deteksi,ID-SN,Sulawesi,False,False,False
+2026-10,Sulawesi Tengah,5428,9,11,2,2.424,semua deteksi,ID-ST,Sulawesi,False,True,False
+2026-10,Sulawesi Tenggara,4696,11,17,6,2.097,semua deteksi,ID-SG,Sulawesi,False,False,False
+2026-10,Sulawesi Utara,973,23,19,-4,0.434,semua deteksi,ID-SA,Sulawesi,False,False,False
+2026-10,Sumatera Barat,28,34,31,-3,0.013,semua deteksi,ID-SB,Sumatera,False,False,False
+2026-10,Sumatera Selatan,24689,3,4,1,11.025,semua deteksi,ID-SS,Sumatera,False,True,False
+2026-10,Sumatera Utara,15,37,34,-3,0.007,semua deteksi,ID-SU,Sumatera,False,False,False
+2026-10,Yogyakarta,19,36,37,1,0.008,semua deteksi,ID-YO,Jawa,False,False,False
+2026-11,Aceh,33,30,35,5,0.103,semua deteksi,ID-AC,Sumatera,False,False,False
+2026-11,Bali,8,35,33,-2,0.025,semua deteksi,ID-BA,Bali & Nusa Tenggara,False,False,False
+2026-11,Banten,93,25,29,4,0.289,semua deteksi,ID-BT,Jawa,False,False,False
+2026-11,Bengkulu,18,32,32,0,0.056,semua deteksi,ID-BE,Sumatera,False,False,False
+2026-11,Gorontalo,266,17,21,4,0.826,semua deteksi,ID-GO,Sulawesi,False,False,False
+2026-11,Jakarta Raya,2,38,38,0,0.006,semua deteksi,ID-JK,Jawa,False,False,False
+2026-11,Jambi,434,13,15,2,1.348,semua deteksi,ID-JA,Sumatera,False,False,False
+2026-11,Jawa Barat,128,22,25,3,0.398,semua deteksi,ID-JB,Jawa,False,False,False
+2026-11,Jawa Tengah,107,24,24,0,0.332,semua deteksi,ID-JT,Jawa,False,False,False
+2026-11,Jawa Timur,340,14,14,0,1.056,semua deteksi,ID-JI,Jawa,False,False,False
+2026-11,Kalimantan Barat,233,18,5,-13,0.724,semua deteksi,ID-KB,Kalimantan,True,False,False
+2026-11,Kalimantan Selatan,852,11,6,-5,2.647,semua deteksi,ID-KS,Kalimantan,False,False,False
+2026-11,Kalimantan Tengah,3540,2,1,-1,10.997,semua deteksi,ID-KT,Kalimantan,False,True,False
+2026-11,Kalimantan Timur,3394,3,4,1,10.543,semua deteksi,ID-KI,Kalimantan,True,True,False
+2026-11,Kalimantan Utara,114,23,28,5,0.354,semua deteksi,ID-KU,Kalimantan,True,False,False
+2026-11,Kepulauan Bangka Belitung,308,15,16,1,0.957,semua deteksi,ID-BB,Sumatera,False,False,False
+2026-11,Kepulauan Riau,9,34,31,-3,0.028,semua deteksi,ID-KR,Sumatera,False,False,False
+2026-11,Lampung,301,16,18,2,0.935,semua deteksi,ID-LA,Sumatera,False,False,False
+2026-11,Maluku,1712,5,8,3,5.318,semua deteksi,ID-MA,Maluku,False,True,False
+2026-11,Maluku Utara,1126,8,12,4,3.498,semua deteksi,ID-MU,Maluku,False,True,False
+2026-11,Nusa Tenggara Barat,634,12,17,5,1.969,semua deteksi,ID-NB,Bali & Nusa Tenggara,False,False,False
+2026-11,Nusa Tenggara Timur,1599,7,10,3,4.967,semua deteksi,ID-NT,Bali & Nusa Tenggara,True,True,False
+2026-11,Papua,87,26,30,4,0.270,semua deteksi,ID-PA,Papua,True,False,False
+2026-11,Papua Barat,149,20,7,-13,0.463,semua deteksi,ID-PB,Papua,False,False,False
+2026-11,Papua Barat Daya,133,21,20,-1,0.413,semua deteksi,ID-PD,Papua,False,False,False
+2026-11,Papua Pegunungan,77,27,22,-5,0.239,semua deteksi,ID-PE,Papua,True,False,False
+2026-11,Papua Selatan,9475,1,2,1,29.433,semua deteksi,ID-PS,Papua,True,True,False
+2026-11,Papua Tengah,25,31,19,-12,0.078,semua deteksi,ID-PT,Papua,False,False,False
+2026-11,Riau,36,29,27,-2,0.112,semua deteksi,ID-RI,Sumatera,False,False,False
+2026-11,Sulawesi Barat,52,28,26,-2,0.162,semua deteksi,ID-SR,Sulawesi,False,False,False
+2026-11,Sulawesi Selatan,1072,9,13,4,3.330,semua deteksi,ID-SN,Sulawesi,False,True,False
+2026-11,Sulawesi Tengah,1697,6,9,3,5.271,semua deteksi,ID-ST,Sulawesi,False,True,False
+2026-11,Sulawesi Tenggara,2966,4,11,7,9.213,semua deteksi,ID-SG,Sulawesi,False,True,False
+2026-11,Sulawesi Utara,177,19,23,4,0.550,semua deteksi,ID-SA,Sulawesi,False,False,False
+2026-11,Sumatera Barat,6,36,34,-2,0.019,semua deteksi,ID-SB,Sumatera,False,False,False
+2026-11,Sumatera Selatan,972,10,3,-7,3.019,semua deteksi,ID-SS,Sumatera,False,True,False
+2026-11,Sumatera Utara,11,33,37,4,0.034,semua deteksi,ID-SU,Sumatera,False,False,False
+2026-11,Yogyakarta,6,36,36,0,0.019,semua deteksi,ID-YO,Jawa,False,False,False
+2026-12,Aceh,7,27,30,3,0.286,semua deteksi,ID-AC,Sumatera,False,False,True
+2026-12,Bali,0,36,35,-1,0.000,semua deteksi,ID-BA,Bali & Nusa Tenggara,False,False,True
+2026-12,Banten,6,28,25,-3,0.245,semua deteksi,ID-BT,Jawa,False,False,True
+2026-12,Bengkulu,4,31,32,1,0.163,semua deteksi,ID-BE,Sumatera,False,False,True
+2026-12,Gorontalo,11,25,17,-8,0.450,semua deteksi,ID-GO,Sulawesi,False,False,True
+2026-12,Jakarta Raya,0,36,38,2,0.000,semua deteksi,ID-JK,Jawa,False,False,True
+2026-12,Jambi,11,25,13,-12,0.450,semua deteksi,ID-JA,Sumatera,False,False,True
+2026-12,Jawa Barat,22,19,22,3,0.899,semua deteksi,ID-JB,Jawa,False,False,True
+2026-12,Jawa Tengah,21,20,24,4,0.858,semua deteksi,ID-JT,Jawa,False,False,True
+2026-12,Jawa Timur,45,11,14,3,1.839,semua deteksi,ID-JI,Jawa,False,False,True
+2026-12,Kalimantan Barat,18,22,18,-4,0.736,semua deteksi,ID-KB,Kalimantan,True,False,True
+2026-12,Kalimantan Selatan,58,8,11,3,2.370,semua deteksi,ID-KS,Kalimantan,False,True,True
+2026-12,Kalimantan Tengah,38,15,2,-13,1.553,semua deteksi,ID-KT,Kalimantan,False,False,True
+2026-12,Kalimantan Timur,327,2,3,1,13.363,semua deteksi,ID-KI,Kalimantan,True,True,True
+2026-12,Kalimantan Utara,23,17,23,6,0.940,semua deteksi,ID-KU,Kalimantan,True,False,True
+2026-12,Kepulauan Bangka Belitung,42,12,15,3,1.716,semua deteksi,ID-BB,Sumatera,False,False,True
+2026-12,Kepulauan Riau,0,36,34,-2,0.000,semua deteksi,ID-KR,Sumatera,False,False,True
+2026-12,Lampung,14,24,16,-8,0.572,semua deteksi,ID-LA,Sumatera,False,False,True
+2026-12,Maluku,59,7,5,-2,2.411,semua deteksi,ID-MA,Maluku,False,True,True
+2026-12,Maluku Utara,130,4,8,4,5.313,semua deteksi,ID-MU,Maluku,False,True,True
+2026-12,Nusa Tenggara Barat,29,16,12,-4,1.185,semua deteksi,ID-NB,Bali & Nusa Tenggara,False,False,True
+2026-12,Nusa Tenggara Timur,47,10,7,-3,1.921,semua deteksi,ID-NT,Bali & Nusa Tenggara,True,True,True
+2026-12,Papua,20,21,26,5,0.817,semua deteksi,ID-PA,Papua,True,False,True
+2026-12,Papua Barat,23,17,20,3,0.940,semua deteksi,ID-PB,Papua,False,False,True
+2026-12,Papua Barat Daya,40,14,21,7,1.635,semua deteksi,ID-PD,Papua,False,False,True
+2026-12,Papua Pegunungan,1,33,27,-6,0.041,semua deteksi,ID-PE,Papua,True,False,True
+2026-12,Papua Selatan,971,1,1,0,39.681,semua deteksi,ID-PS,Papua,True,True,True
+2026-12,Papua Tengah,3,32,31,-1,0.123,semua deteksi,ID-PT,Papua,False,False,True
+2026-12,Riau,5,29,29,0,0.204,semua deteksi,ID-RI,Sumatera,False,False,True
+2026-12,Sulawesi Barat,41,13,28,15,1.676,semua deteksi,ID-SR,Sulawesi,False,False,True
+2026-12,Sulawesi Selatan,58,8,9,1,2.370,semua deteksi,ID-SN,Sulawesi,False,True,True
+2026-12,Sulawesi Tengah,96,6,6,0,3.923,semua deteksi,ID-ST,Sulawesi,False,True,True
+2026-12,Sulawesi Tenggara,143,3,4,1,5.844,semua deteksi,ID-SG,Sulawesi,False,True,True
+2026-12,Sulawesi Utara,17,23,19,-4,0.695,semua deteksi,ID-SA,Sulawesi,False,False,True
+2026-12,Sumatera Barat,1,33,36,3,0.041,semua deteksi,ID-SB,Sumatera,False,False,True
+2026-12,Sumatera Selatan,110,5,10,5,4.495,semua deteksi,ID-SS,Sumatera,False,True,True
+2026-12,Sumatera Utara,5,29,33,4,0.204,semua deteksi,ID-SU,Sumatera,False,False,True
+2026-12,Yogyakarta,1,33,36,3,0.041,semua deteksi,ID-YO,Jawa,False,False,True

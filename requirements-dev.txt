@@ -1,0 +1,14 @@
+# Development tools and notebook extras.
+-r requirements.txt
+pytest==9.2.0
+ruff==0.17.3
+
+# Notebook extras (notebooks/karhutla_hotspot_analysis.ipynb and src/karhutla/firms_season.py)
+jupyterlab==4.6.7
+geopandas==1.2.1
+pyogrio==0.13.0
+matplotlib==3.11.2
+seaborn==0.13.2
+statsmodels==0.15.0
+requests==2.34.2
+python-dotenv==1.2.4
